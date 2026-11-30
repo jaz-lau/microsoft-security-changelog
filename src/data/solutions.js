@@ -2233,6 +2233,7 @@ export const RAW_SOLUTIONS = [
     name: "Honey Labs",
     alias: "HoneyLabs",
     entries: [
+      { version: "3.0.1", date: "26-11-2026", text: "Playbook comments on addresses seen only by interactive sensors and tags incidents again; workbook labels confidence 50 (Mozi peer URLs); new logo.", contentTypes: ["Playbook","Workbook"] },
       { version: "3.0.0", date: "12-11-2026", text: "Initial Solution Release.", contentTypes: [] },
     ],
   },
@@ -2285,6 +2286,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Illumio Insight",
     entries: [
+      { version: "3.3.4", date: "23-11-2026", text: "Description , Table name , Table type changes for CCF Data Connector", contentTypes: ["Data Connector"] },
       { version: "3.3.3", date: "17-05-2026", text: "Description , Polling api and Table columns changes for CCF Data Connector", contentTypes: ["Data Connector"] },
       { version: "3.3.2", date: "29-09-2025", text: "Dsecription , Instruction changes for CCF Data Connector , changing ps script to change desriptions in UiDefnition", contentTypes: ["Data Connector"] },
       { version: "3.3.1", date: "12-09-2025", text: "Adding iIlumio InsightsSummary CCF Data Connector to Illumio Insights Solution, changing URL of Illumio Resources to gw.console.illum.io", contentTypes: ["Data Connector"] },
@@ -3959,6 +3961,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Samsung Knox Asset Intelligence",
     entries: [
+      { version: "3.0.4", date: "16-10-2026", text: "Added new Analytic rule (Potential Multistage Attack Detected) & Updated Data Connector to support new events and columns.", contentTypes: ["Analytic Rule","Data Connector"] },
       { version: "3.0.2", date: "25-07-2025", text: "Updated Data Connector to support new Columns.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "28-01-2025", text: "Enhance DCR instruction steps in Data Connector & Update Analytics rules name.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "22-04-2025", text: "Initial Solution public Release.", contentTypes: [] },
@@ -4460,15 +4463,6 @@ export const RAW_SOLUTIONS = [
       { version: "3.0.3", date: "10-04-2024", text: "Updated Entity Mappings Analytic Rule FailedLogonAttempts_UnknownUser.yaml", contentTypes: ["Analytic Rule"] },
       { version: "3.0.2", date: "21-02-2024", text: "Addition of new Syslog AMA Data Connector", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "01-02-2024", text: "Hunting Queries Description updated", contentTypes: ["Hunting Query"] },
-    ],
-  },
-  {
-    name: "Tacit Red Defender Threat Intelligence",
-    alias: "TacitRed-Defender-ThreatIntelligence",
-    entries: [
-      { version: "3.0.2", date: "25-05-2026", text: "Fixed Content Hub InvalidTemplate deployment failure on hyphenated workspace names. Bound Application Insights to the selected Log Analytics workspace via WorkspaceResourceId so deployment does not require permission to create a managed resource group. Replaced hardcoded EndpointSuffix=core.windows.net with environment().suffixes.storage so the template works in sovereign clouds. Changed the location parameter default in Playbooks/TacitRedDefenderTI_FunctionApp/azuredeploy.json to [resourceGroup().location] so standalone deployments resolve a real region. Post-deployment guidance in README still requires manually assigning Storage Blob Data Owner to the Function App managed identity.", contentTypes: ["Playbook"] },
-      { version: "3.0.1", date: "11-02-2026", text: "Fixed deployment failure: Restored functionCode.zip package removed in prior commit. Removed workspace-scoped roleAssignments from Function App template to resolve InvalidTemplate error during Content Hub deployment.", contentTypes: [] },
-      { version: "3.0.0", date: "09-12-2025", text: "Initial release of TacitRed Defender Threat Intelligence solution with Azure Function and Logic App playbook for syncing TacitRed compromised credentials to Microsoft Defender Threat Intelligence.", contentTypes: ["Playbook"] },
     ],
   },
   {
