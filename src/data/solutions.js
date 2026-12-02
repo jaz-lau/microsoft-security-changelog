@@ -2297,7 +2297,8 @@ export const RAW_SOLUTIONS = [
     name: "Illumio SaaS",
     alias: "IllumioSaaS",
     entries: [
-      { version: "3.4.3", date: "30-10-2026", text: "Upgraded Playbook Function App runtime to Node.js 22 and refreshed dependencies to remediate CVE-2026-111497.", contentTypes: ["Playbook"] },
+      { version: "3.4.3", date: "25-11-2026", text: "Upgraded Playbook Function App runtime to Node.js 22 and refreshed dependencies to remediate CVE-2026-111497.", contentTypes: ["Playbook"] },
+      { version: "3.4.3", date: "25-11-2026", text: "Rebuilt IllumioEventsConn and IllumioQueueTrigger function packages with refreshed requirements.txt (aiobotocore 2.26.0 / urllib3 >=2.8.0) and removed bundled dev artifacts to fully clear urllib3 vulnerability findings (CVE-2026-97687, CVE-2026-97689).", contentTypes: [] },
       { version: "3.4.2", date: "27-10-2026", text: "Upgraded aiobotocore to 2.26.0 to remediate urllib3 vulnerabilities (CVE-2026-97687, CVE-2026-97689).", contentTypes: [] },
       { version: "3.4.1", date: "13-03-2026", text: "Update function app to use Managed Identity.", contentTypes: [] },
       { version: "3.4.0", date: "03-02-2025", text: "Added 2 new Parser.", contentTypes: ["Parser"] },
@@ -2797,6 +2798,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Microsoft Entra ID",
     entries: [
+      { version: "3.3.23", date: "30-11-2026", text: "Fixed Microsoft Graph validation errors in XDR Detections (NRT_AuthenticationMethodsChangedforVIPUsers.yaml and NewOnmicrosoftDomainAdded.yaml) by removing unsupported schedule lookback and replacing incomplete DNS entity mapping with DNSDomainName in customDetails, and updated 6 NRT_* XDR Detections to PT1H frequency where mv-apply or mv-expand is used.", contentTypes: [] },
       { version: "3.3.22", date: "26-11-2026", text: "Fixed case-sensitive guest matching in the External guest invitation followed by Microsoft Entra ID PowerShell signin Analytic Rule and its XDR Detection copy.", contentTypes: ["Analytic Rule"] },
       { version: "3.3.21", date: "18-11-2026", text: "Corrected the required data type of the Account Created and Deleted in Short Timeframe Analytic Rule and its XDR Detection copy from SigninLogs to AuditLogs. Corrected the XDR Detection schedule lookback property and MITRE subtechnique mappings.", contentTypes: ["Analytic Rule"] },
       { version: "3.3.20", date: "25-10-2026", text: "Added 74 Defender XDR Custom Detections and 2 Defender XDR Workbooks (AzureActiveDirectoryAuditLogs and AzureActiveDirectorySignins). Updated Analytic Rules metadata and Workbook (ConditionalAccessSISM, AzureActiveDirectoryAuditLogs, and AzureActiveDirectorySignins) parameters.", contentTypes: ["Analytic Rule","Workbook"] },
@@ -4592,6 +4594,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Threat Intelligence (NEW)",
     entries: [
+      { version: "3.2.3", date: "23-11-2026", text: "Fixed Microsoft Graph validation error in XDR Detection (imDns_DomainEntity_DnsEvents.yaml) by replacing incomplete DNS entity mapping with DNSDomainName in customDetails, synchronized querySha256 in 3 XDR Detections (DomainEntity_CommonSecurityLog.yaml, DomainEntity_PaloAlto.yaml, URLEntity_PaloAlto.yaml), and added GitHubAudit dataType metadata to Threat Intel Matches to GitHub Audit Logs.yaml.", contentTypes: [] },
       { version: "3.2.2", date: "26-10-2026", text: "Added 52 Defender XDR Custom Detections. Updated Analytic Rule (DomainEntity_PaloAlto.yaml) and Workbook (ThreatIntelligenceNew.json).", contentTypes: ["Analytic Rule","Workbook"] },
       { version: "3.0.21", date: "29-07-2026", text: "Removed the Premium Microsoft Defender Threat Intelligence Data Connector from the Threat Intelligence (NEW) Solution.", contentTypes: ["Data Connector"] },
       { version: "3.0.20", date: "21-07-2026", text: "Updated the URLEntity AuditLogs analytic rule to 1.2.11 and refine its URL extraction and lowercase normalization so URL IoC matches in AuditLogs are more reliable.", contentTypes: ["Analytic Rule"] },
@@ -5193,6 +5196,13 @@ export const RAW_SOLUTIONS = [
     alias: "XdrLogRaider",
     entries: [
       { version: "3.0.0", date: "13-07-2026", text: "Initial Solution release. Adds the XdrLogRaider Azure Function data connector for Microsoft Defender XDR portal-internal /apiproxy/* telemetry (per-Category Defender__CL tables).", contentTypes: ["Data Connector"] },
+    ],
+  },
+  {
+    name: "Xposed Or Not",
+    alias: "XposedOrNot",
+    entries: [
+      { version: "3.0.0", date: "11-11-2026", text: "Initial Solution Release with CCF Data Connector, Parser, Analytic Rule and Workbook", contentTypes: ["Analytic Rule","Data Connector","Workbook","Parser"] },
     ],
   },
   {
