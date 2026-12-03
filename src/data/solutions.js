@@ -670,7 +670,9 @@ export const RAW_SOLUTIONS = [
   {
     name: "Business Email Compromise - Financial Fraud",
     entries: [
+      { version: "3.2.4", date: "27-11-2026", text: "Repackaged solution for PR #15290 (package refresh and metadata alignment).", contentTypes: [] },
       { version: "3.2.3", date: "22-10-2026", text: "Removed unsupported AWS S3 Custom Detection (SuspiciousAccessOfBECRelatedDocumentsInAWSS3Buckets.yaml).", contentTypes: [] },
+      { version: "3.0.11", date: "26-10-2026", text: "Fixed time-window and join logic in Hunting Query Risky Sign-in with new MFA method", contentTypes: ["Hunting Query"] },
       { version: "3.0.10", date: "10-11-2025", text: "Update in Analytical Rule alert description", contentTypes: ["Analytic Rule"] },
       { version: "3.0.9", date: "05-06-2024", text: "Analytical Rule description updated", contentTypes: ["Analytic Rule"] },
       { version: "3.0.8", date: "04-04-2024", text: "Updated Entity Mappings", contentTypes: [] },
@@ -1039,6 +1041,7 @@ export const RAW_SOLUTIONS = [
     name: "Cognyte Luminar",
     alias: "CognyteLuminar",
     entries: [
+      { version: "3.2.2", date: "25-11-2026", text: "Moved ingestion from the retired Microsoft Graph tiIndicators API to the Microsoft Sentinel STIX objects upload API (ThreatIntelIndicators / ThreatIntelObjects). Native STIX 2.1 pass-through for the iocs and cyberfeeds collections, including threat actors, identities and relationships; Cyber Feeds indicators enriched from Luminar reports. Expired indicators are no longer uploaded. Per-collection checkpoints saved after each uploaded batch, with a 25-minute run budget per execution. New settings: WorkspaceID, LuminarBaseURL, LuminarCollections, DefaultIndicatorValidityDays, DefaultConfidence, TLPLevel. The Entra app now needs the Microsoft Sentinel Contributor role on the workspace instead of a Graph permission. Leaked records are no longer converted into indicators.", contentTypes: [] },
       { version: "3.0.2", date: "15-04-2025", text: "Added Cognyte Luminar Taxii Server", contentTypes: [] },
       { version: "3.0.1", date: "07-08-2024", text: "Updated the python runtime version to 3.11", contentTypes: [] },
       { version: "3.0.0", date: "15-09-2023", text: "Initial Solution Release", contentTypes: [] },
@@ -2083,6 +2086,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform Security Command Center",
     entries: [
+      { version: "3.2.4", date: "01-12-2026", text: "Updated Data Connector to CCF (GoogleSCC_CCP), restoring workspace resource ID and deployment-context parameter definitions from package 3.0.7 to fix undefined ARM references. Added Workbook for unified monitoring and visibility.", contentTypes: ["Data Connector","Workbook"] },
       { version: "3.2.3", date: "19-11-2026", text: "Updated Data Connector UI type from static to generic.", contentTypes: ["Data Connector"] },
       { version: "3.2.2", date: "22-10-2026", text: "Added Defender XDR custom detections and V3.1 hybrid solution package.", contentTypes: [] },
       { version: "3.0.7", date: "11-11-2025", text: "Add New Analytic Rules and Hunting Queries", contentTypes: ["Analytic Rule","Hunting Query"] },
@@ -2593,6 +2597,12 @@ export const RAW_SOLUTIONS = [
     entries: [
       { version: "3.0.0", date: "13-02-2026", text: "Migrate connector to CCF", contentTypes: [] },
       { version: "3.0.0", date: "13-02-2026", text: "Fix wrong syntax on extracting parameters in mainTemplate.json", contentTypes: [] },
+    ],
+  },
+  {
+    name: "Malanta Pre-Attack Intelligence & Prevention",
+    entries: [
+      { version: "3.2.2", date: "26-11-2026", text: "Initial solution release: indicators through Microsoft Sentinel's built-in Threat Intelligence - TAXII data connector from Malanta's TAXII 2.1 server; 8 Parsers, 8 Analytic Rules, 6 Hunting Queries, 1 Workbook, 1 Watchlist and 3 Playbooks (incident enrichment, on-demand lookup of a domain or IP, preventive response with Microsoft Defender for Endpoint).", contentTypes: ["Analytic Rule","Hunting Query","Data Connector","Playbook","Workbook","Parser"] },
     ],
   },
   {
