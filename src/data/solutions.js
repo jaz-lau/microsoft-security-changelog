@@ -761,6 +761,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Checkpoint Email Security",
     entries: [
+      { version: "3.0.3", date: "01-12-2026", text: "Corrected API key guidance in the Data Connector page and README: audit logs require an Infinity Portal service API key (not Logs as a Service); security events and exceptions use an Email & Collaboration service key.", contentTypes: ["Data Connector"] },
       { version: "3.0.2", date: "08-10-2026", text: "Fixed CheckPointEmailSecurityEvents pagination by sending the scroll ID under requestData, reduced duplicate exception data with daily polling and deduplicating parsers, set API request timeouts to 30 seconds for connectivity-check compatibility, and added DCR dependencies on all custom tables to prevent first-deployment races.", contentTypes: ["Parser"] },
       { version: "3.0.1", date: "21-07-2026", text: "Promote CCF Data Connector to GA.", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "08-07-2026", text: "Initial release. Added Data Connector for Check Point Email Security (via Codeless Connector Framework) ingesting Security Events, Anti-Phishing Exceptions, Spam Exceptions, and Audit Logs data streams.", contentTypes: ["Data Connector"] },
@@ -1082,6 +1083,13 @@ export const RAW_SOLUTIONS = [
       { version: "3.0.2", date: "28-03-2024", text: "Update Playbook - Bug fix in disabling data aging", contentTypes: ["Playbook"] },
       { version: "3.0.1", date: "28-03-2024", text: "Adding Data Connector for Commvault Sentinel Integration", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "21-08-2023", text: "Initial Solution Release", contentTypes: [] },
+    ],
+  },
+  {
+    name: "Conditional Access Emergency Access Safeguard",
+    alias: "ConditionalAccessEmergencyAccessSafeguard",
+    entries: [
+      { version: "3.0.0", date: "19-11-2026", text: "Initial Solution Release.", contentTypes: [] },
     ],
   },
   {
@@ -2086,6 +2094,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform Security Command Center",
     entries: [
+      { version: "3.2.5", date: "03-12-2026", text: "Added CCF Data Connector source files (GoogleSCC_CCP), migrated Workbook to Defender XDR (XDR Workbooks/GCPSecurityCommandCenter.json), and synchronized V3.1 hybrid package for version 3.2.5.", contentTypes: ["Data Connector","Workbook"] },
       { version: "3.2.4", date: "01-12-2026", text: "Updated Data Connector to CCF (GoogleSCC_CCP), restoring workspace resource ID and deployment-context parameter definitions from package 3.0.7 to fix undefined ARM references. Added Workbook for unified monitoring and visibility.", contentTypes: ["Data Connector","Workbook"] },
       { version: "3.2.3", date: "19-11-2026", text: "Updated Data Connector UI type from static to generic.", contentTypes: ["Data Connector"] },
       { version: "3.2.2", date: "22-10-2026", text: "Added Defender XDR custom detections and V3.1 hybrid solution package.", contentTypes: [] },
@@ -2121,6 +2130,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Kubernetes Engine",
     entries: [
+      { version: "3.2.2", date: "03-12-2026", text: "Updated the GKE Data Connector to use one collector per Pub/Sub subscription, route logs to the six existing tables, and populate GKEAudit.logName for new records. Disconnect legacy collectors before connecting the replacement; the connector UI warns against subscription sharing and recommends using the provided Terraform scripts.", contentTypes: ["Data Connector"] },
       { version: "3.0.2", date: "27-02-2026", text: "Update Google Kubernetes Engine CCF Data Connector with GA Public Documentation, updated GCP Grid to have Stream information.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "06-10-2025", text: "Google Kubernetes Engine CCF Data Connector Moving to GA.", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "08-04-2025", text: "Initial Solution Release.", contentTypes: [] },
@@ -3278,6 +3288,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Okta Single Sign-On",
     entries: [
+      { version: "3.2.3", date: "01-12-2026", text: "Updated Okta V2 connector rate-limit evaluation, custom rate-limit response headers, and setup guidance; added table and column descriptions to the Data Connector schema.", contentTypes: ["Data Connector"] },
       { version: "3.2.2", date: "25-10-2026", text: "Restored DeployParser parameter and Parser resource deployment condition for the OktaSSO Parser alongside the nine disabled Defender XDR Custom Detections and one Defender XDR Workbook so Content Hub installation and multi-workspace deployment succeed.", contentTypes: ["Workbook","Parser"] },
       { version: "3.2.1", date: "15-10-2026", text: "Added 9 disabled Defender XDR Custom Detections and 1 Defender XDR Workbook (OktaSingleSignOn.json) alongside the existing Sentinel content, updated the reference link in azuredeploy_Okta_native_poller_connector_v2.json, and updated the solution package to 3.2.1.", contentTypes: ["Workbook"] },
       { version: "3.1.11", date: "28-09-2026", text: "Removed the deprecated Okta Single Sign-On Azure Function data connector from the solution package", contentTypes: ["Data Connector"] },
@@ -3564,6 +3575,12 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "Privara Unmask",
+    entries: [
+      { version: "3.2.2", date: "04-12-2026", text: "Initial release: Privara Unmask data connector (Codeless Connector Framework, tables PrivaraUnmaskIndicators_CL and PrivaraUnmaskJobs_CL), 5 analytics rules (ASIM network session, DNS, web session and file event matches, new live C2), 4 hunting queries, the Privara Unmask workbook, and 2 playbooks (incident enrichment by SHA-256, C2 import to threat intelligence with the Upload STIX Objects API). A C2 recovered as a dead-drop URL on a shared service (for example a Telegram channel) matches only that exact URL, never the shared host.", contentTypes: ["Hunting Query","Data Connector","Playbook","Workbook"] },
+    ],
+  },
+  {
     name: "PRODAFT USTA - Account Takeover Prevention",
     entries: [
       { version: "3.0.2", date: "03-08-2026", text: "Updated the backfill Playbook (v1.2) to create the PRODAFTUstaCompromisedCredentials_CL table when it does not exist yet, so the backfill can run before the Data Connector has ingested its first record; adds a TableRetentionDays parameter. Also builds the Data Connector paging nextPageUrl with the ARM uri() function instead of concat() so the template passes the ARM-TTK *URIs Should Be Properly Constructed* validation, and tolerates a trailing slash on the USTA base URL.", contentTypes: ["Data Connector","Playbook"] },
@@ -3739,6 +3756,7 @@ export const RAW_SOLUTIONS = [
     name: "Rapid7Insight VM",
     alias: "Rapid7InsightVM",
     entries: [
+      { version: "3.4.0", date: "01-12-2026", text: "Updated Rapid7InsightVM CCF data connector to support multiple connections with unique aliases, per-connection region settings, and grid-based management of Assets and Vulnerabilities pollers. Added guidance that existing pollers continue running but may not appear in the connections grid.", contentTypes: ["Data Connector"] },
       { version: "3.3.1", date: "18-09-2026", text: "Updated Rapid7InsightVM CCP data connector definition to use adjustable QueryWindow.", contentTypes: ["Data Connector"] },
       { version: "3.3.0", date: "01-07-2026", text: "Updated Rapid7InsightVM CCP data connector definition generally available.", contentTypes: ["Data Connector"] },
       { version: "3.2.0", date: "05-03-2026", text: "Added new Rapid7InsightVM CCP data connector", contentTypes: ["Data Connector"] },
@@ -4191,6 +4209,7 @@ export const RAW_SOLUTIONS = [
     name: "Silent Push",
     alias: "SilentPush",
     entries: [
+      { version: "3.2.0", date: "01-12-2026", text: "Feeds data connector now supports multiple feeds: add each feed export from the connector page (one poller per feed, all writing to SLP_Feeds_CL). Data source is now required.", contentTypes: ["Data Connector"] },
       { version: "3.1.3", date: "23-11-2026", text: "Fixed the data connector error \"total retention 30 is smaller than the retention 90\" (the table now uses the workspace retention). Fixed \"Create playbook\" errors for the Full playbooks. SLP_Feeds_CL numeric, boolean and date columns now use proper types.", contentTypes: ["Data Connector","Playbook"] },
       { version: "3.1.2", date: "10-11-2026", text: "Feeds data connector now polls once every 24 hours. Fixed the Marketplace install error about an empty location. Export playbooks no longer use a fixed export: choose the export_category and file_name in the Export action before enabling.", contentTypes: ["Data Connector","Playbook"] },
       { version: "3.1.1", date: "04-11-2026", text: "Added custom connector \"deploy it first\" link. Fixed errors when creating the Full playbooks from templates.", contentTypes: ["Playbook"] },
@@ -4552,6 +4571,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "TheHive",
     entries: [
+      { version: "3.1.0", date: "03-12-2026", text: "Added TheHive data connector upgrade guidance: disconnect the legacy connection before upgrading, reconnect with a unique alias, and verify ingestion. Expanded the TheHiveData_CL column descriptions.", contentTypes: ["Data Connector"] },
       { version: "3.0.3", date: "06-11-2026", text: "Adding multi-instance support", contentTypes: [] },
       { version: "3.0.2", date: "06-04-2026", text: "codeless Data Connector bases on Rest + api polling Moved to GA + small fix to avoid arm-ttk validation issue", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "05-03-2026", text: "codeless Data Connector bases on Rest api polling", contentTypes: ["Data Connector"] },
@@ -4676,6 +4696,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Trellix",
     entries: [
+      { version: "3.1.0", date: "03-12-2026", text: "Added upgrade and reconnection guidance to the Trellix data connector and customer README.", contentTypes: ["Data Connector"] },
       { version: "3.0.3", date: "11-11-2026", text: "Added multi-instance support to the Data Connector.", contentTypes: ["Data Connector"] },
       { version: "3.0.2", date: "08-07-2026", text: "Remove unsupported template attributes from table definition", contentTypes: [] },
       { version: "3.0.1", date: "03-04-2026", text: "Move Trellix solution to GA, remove preview state.", contentTypes: [] },
@@ -5086,6 +5107,12 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "WhoisXML API",
+    entries: [
+      { version: "3.0.0", date: "25-11-2026", text: "Initial release: CCF data connector for Newly Registered Domains 2.0, Threat Intelligence and Bulk Registration Risk; 6 analytic rules matching them against DNS, web proxy, endpoint and email logs; 3 hunting queries; 3 watchlists.", contentTypes: ["Analytic Rule","Hunting Query","Data Connector"] },
+    ],
+  },
+  {
     name: "Windows Firewall",
     entries: [
       { version: "3.2.2", date: "20-04-2026", text: "Added Defender XDR Workbook WindowsFirewall.json for Microsoft Defender portal support", contentTypes: ["Workbook"] },
@@ -5313,6 +5340,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Zscaler Private Access (ZPA)",
     entries: [
+      { version: "3.2.3", date: "03-12-2026", text: "Fixed the Zscaler - Shared ZPA session Analytic Rule (v1.0.4) and synchronized Defender XDR Custom Detection (v3.2.3)", contentTypes: ["Analytic Rule"] },
       { version: "3.2.2", date: "21-10-2026", text: "Added Defender XDR Custom Detections (10, migrated from the Analytic Rules) and Defender XDR Workbook (migrated from ZscalerZPA workbook); V3.1 packaging.", contentTypes: ["Analytic Rule","Workbook"] },
       { version: "3.0.4", date: "12-01-2026", text: "Updated the ZscalerZPAUnexpectedSessionDuration Analytic Rule", contentTypes: ["Analytic Rule"] },
       { version: "3.0.3", date: "28-08-2025", text: "The parser query now includes additional fields such as SessionID, IPProtocol, ClientCountryCode, and others, improving event parsing and enrichment.", contentTypes: ["Parser"] },
