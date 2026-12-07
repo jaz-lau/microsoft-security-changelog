@@ -646,6 +646,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Box",
     entries: [
+      { version: "3.1.8", date: "02-12-2026", text: "Updated Analytic Rule Box - Abnormal user activity so it compares each user's last hour with their own hourly baseline over the previous 14 days.", contentTypes: ["Analytic Rule"] },
       { version: "3.1.7", date: "19-10-2026", text: "Updated rule to compare the new user's email domain with the corporate domain from SrcUserUpn, normalizing both to lowercase.", contentTypes: [] },
       { version: "3.1.6", date: "11-08-2026", text: "Added top-level action_by ingestion and exposed recorded_at through the parser.", contentTypes: ["Parser"] },
       { version: "3.1.5", date: "09-07-2026", text: "Updated Parser and CCF Data Connector DCR.", contentTypes: ["Data Connector","Parser"] },
@@ -1295,9 +1296,11 @@ export const RAW_SOLUTIONS = [
   {
     name: "Cyble Vision",
     entries: [
-      { version: "3.0.4.", date: "16-11-2026", text: "Added new CCF Data Connector- Cyble Vision IOC.", contentTypes: ["Data Connector"] },
-      { version: "3.0.4.", date: "16-11-2026", text: "Added new Analytic Rules for IOC to raise incidents.", contentTypes: ["Analytic Rule"] },
-      { version: "3.0.4.", date: "16-11-2026", text: "Added querywindow parameter.", contentTypes: [] },
+      { version: "3.0.5", date: "04-12-2026", text: "Add optional region, industry, and country filters to the IOC Connector.", contentTypes: [] },
+      { version: "3.0.5", date: "04-12-2026", text: "Add a multi-select Services setting and use the selected services to filter ingested alerts in Alerts Connector.", contentTypes: [] },
+      { version: "3.0.4", date: "16-11-2026", text: "Added new CCF Data Connector- Cyble Vision IOC.", contentTypes: ["Data Connector"] },
+      { version: "3.0.4", date: "16-11-2026", text: "Added new Analytic Rules for IOC to raise incidents.", contentTypes: ["Analytic Rule"] },
+      { version: "3.0.4", date: "16-11-2026", text: "Added querywindow parameter.", contentTypes: [] },
       { version: "3.0.3", date: "12-01-2026", text: "Updated API endpoint for CCF Data Connector.", contentTypes: ["Data Connector"] },
       { version: "3.0.3", date: "12-01-2026", text: "Minor descriptive changes to Analytic Rule and Playbook.Updated Playbook API Body.", contentTypes: ["Analytic Rule","Playbook"] },
       { version: "3.0.2", date: "14-12-2025", text: "Added new CCF data connector.", contentTypes: ["Data Connector"] },
@@ -3577,6 +3580,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Privara Unmask",
     entries: [
+      { version: "3.2.3", date: "04-12-2026", text: "Workbook: the overview tiles now add up to \"Samples analysed\" (new tile \"Not completed\", analyses that did not complete and are not charged), and the spend tile also shows how many C2 results were at no charge.", contentTypes: ["Workbook"] },
       { version: "3.2.2", date: "04-12-2026", text: "Initial release: Privara Unmask data connector (Codeless Connector Framework, tables PrivaraUnmaskIndicators_CL and PrivaraUnmaskJobs_CL), 5 analytics rules (ASIM network session, DNS, web session and file event matches, new live C2), 4 hunting queries, the Privara Unmask workbook, and 2 playbooks (incident enrichment by SHA-256, C2 import to threat intelligence with the Upload STIX Objects API). A C2 recovered as a dead-drop URL on a shared service (for example a Telegram channel) matches only that exact URL, never the shared host.", contentTypes: ["Hunting Query","Data Connector","Playbook","Workbook"] },
     ],
   },
@@ -4262,6 +4266,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Snowflake",
     entries: [
+      { version: "3.2.4", date: "29-11-2026", text: "Corrected the CCF Data Connector OAuth redirect URI to the documented portal.azure.com host", contentTypes: ["Data Connector"] },
       { version: "3.2.3", date: "20-11-2026", text: "Migrated to Snowflake OAuth", contentTypes: [] },
       { version: "3.2.2", date: "21-10-2026", text: "Migrated Analytic Rules to Microsoft Defender XDR Custom Detections (XDR Detections) and the Workbook to an XDR Workbook; fixed EventType field in 2 login-failure Analytic Rules (LoginEventType).", contentTypes: ["Analytic Rule","Workbook"] },
       { version: "3.2.0", date: "22-09-2026", text: "Added V3 Snowflake tables for nested ingestion.", contentTypes: [] },
@@ -4303,6 +4308,7 @@ export const RAW_SOLUTIONS = [
     name: "SOC Process Framework",
     alias: "SOC-Process-Framework",
     entries: [
+      { version: "3.2.3", date: "07-12-2026", text: "Updated dead Technical Resources links in the SOCProcessFramework Workbook and updated the V3.1 solution package.", contentTypes: ["Workbook"] },
       { version: "3.2.2", date: "20-10-2026", text: "Migrated 4 Workbooks to Microsoft Defender XDR and updated the solution package to V3.1.", contentTypes: ["Workbook"] },
       { version: "3.0.2", date: "10-07-2025", text: "Updates to the playbook description, prerequisites, and post-deployment instructions, as well as adjustments to variable naming conventions for consistency .", contentTypes: ["Playbook"] },
       { version: "3.0.1", date: "24-07-2023", text: "Update Table markdown from \" : \" to \" - \" in SOCProcessFramework Workbook .", contentTypes: ["Workbook"] },
