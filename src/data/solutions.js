@@ -567,10 +567,11 @@ export const RAW_SOLUTIONS = [
     name: "Big ID",
     alias: "BigID",
     entries: [
+      { version: "3.1.0", date: "23-11-2026", text: "Updated BigID DSPM CCF Data Connector to ingest DSPM cases (BigIDDSPMCases_CL), classifier inventory (BigIDDSPMCaseClassifiers_CL), and on-demand full catalog evidence (BigIDDSPMEvidence_CL), added BigIDDSPMCases KQL Parser, interactive BigIDDSPMOverview Workbook, and on-demand 1,000-object catalog evidence Playbook (BigID-GetCaseAssetEvidence).", contentTypes: ["Data Connector","Playbook","Workbook","Parser"] },
+      { version: "3.0.1", date: "28-06-2026", text: "Catalog query adjusted to fix an issue where CCF doesn't poll any catalog object in specific environments", contentTypes: [] },
       { version: "3.0.0", date: "13-01-2026", text: "First version of a BigID DSPM CCF Connector.", contentTypes: [] },
       { version: "3.0.0", date: "13-01-2026", text: "BigID DSPM CCF Connector now using JWT user token authentication", contentTypes: [] },
       { version: "3.0.0", date: "13-01-2026", text: "BigID DSPM Asset expansion and mapping", contentTypes: [] },
-      { version: "3.0.1", date: "28-06-2026", text: "Catalog query adjusted to fix an issue where CCF doesn't poll any catalog object in specific environments", contentTypes: [] },
     ],
   },
   {
