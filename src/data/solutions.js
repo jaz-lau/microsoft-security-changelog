@@ -1237,6 +1237,7 @@ export const RAW_SOLUTIONS = [
     name: "CyberArk Audit",
     alias: "CyberArkAudit",
     entries: [
+      { version: "3.2.3", date: "08-12-2026", text: "Added 3 Defender XDR Detections migrated from Analytic Rules and updated solution to V3.1 package format.", contentTypes: ["Analytic Rule"] },
       { version: "3.2.2", date: "10-11-2026", text: "CCF connector: add Feature Adoption usage reporting with a *Disable usage reporting* opt-out; remove legacy x-cybr-telemetry header", contentTypes: [] },
       { version: "3.2.1", date: "02-09-2026", text: "Security Patch: Remove logResponseContent attribute from Polling Config", contentTypes: [] },
       { version: "3.2.0", date: "06-07-2026", text: "Rebrand to Idira and remove deprecated Azure Functions Data Connector", contentTypes: ["Data Connector"] },
@@ -1462,6 +1463,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Datadog",
     entries: [
+      { version: "3.1.1", date: "08-12-2026", text: "Promoted the Datadog CCF Data Connector for audit events, indexed logs, and security signals from public preview to general availability.", contentTypes: ["Data Connector"] },
       { version: "3.1.0", date: "12-08-2026", text: "Replaced the audit-only Datadog CCF Data Connector with the combined Datadog connector for audit events, indexed logs, and security signals.", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "06-08-2026", text: "Initial Solution Release. Added the Datadog Audit Logs CCF Data Connector.", contentTypes: ["Data Connector"] },
     ],
@@ -2304,7 +2306,6 @@ export const RAW_SOLUTIONS = [
   {
     name: "Illumio Insight",
     entries: [
-      { version: "3.3.4", date: "23-11-2026", text: "Description , Table name , Table type changes for CCF Data Connector", contentTypes: ["Data Connector"] },
       { version: "3.3.3", date: "17-05-2026", text: "Description , Polling api and Table columns changes for CCF Data Connector", contentTypes: ["Data Connector"] },
       { version: "3.3.2", date: "29-09-2025", text: "Dsecription , Instruction changes for CCF Data Connector , changing ps script to change desriptions in UiDefnition", contentTypes: ["Data Connector"] },
       { version: "3.3.1", date: "12-09-2025", text: "Adding iIlumio InsightsSummary CCF Data Connector to Illumio Insights Solution, changing URL of Illumio Resources to gw.console.illum.io", contentTypes: ["Data Connector"] },
@@ -2795,6 +2796,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Microsoft Defender XDR",
     entries: [
+      { version: "3.2.3", date: "09-12-2026", text: "Replaced retired URLhaus IOC feed URLs in Hunting Queries, fixed registry key path in Analytic Rule and Hunting Query MosaicLoader.yaml, aligned instanceId with contentId in XDR Workbooks, and fixed typos in Analytic Rule and Hunting Queries names and descriptions.", contentTypes: ["Analytic Rule","Hunting Query","Workbook"] },
       { version: "3.2.2", date: "15-10-2026", text: "Fixed queries, time filters and charts in XDR Workbooks.", contentTypes: ["Workbook"] },
       { version: "3.2.1", date: "15-10-2026", text: "Added 3 XDR Workbooks alongside the existing Sentinel workbooks.", contentTypes: ["Workbook"] },
       { version: "3.0.18", date: "03-09-2026", text: "Added 57 new Hunting Queries for Microsoft Defender for Office 365 email and collaboration protection. Updated the Workbook Microsoft Defender for Office 365 Detections and Insights to version 4.0.0, adding Microsoft Teams collaboration and file malware coverage, and additional Advanced Hunting data types.", contentTypes: ["Hunting Query","Workbook"] },
@@ -4287,7 +4289,9 @@ export const RAW_SOLUTIONS = [
   {
     name: "SOC Handbook",
     entries: [
+      { version: "3.2.3", date: "06-11-2026", text: "Updated the *AzureSentinelCost* Workbook (version 1.6.0) and corresponding Defender XDR Workbook with default-on Help tips, read-only retention planning, clearer cost and eligibility guidance, accurate partial-window usage allocation, UTC-day grant caps, and improved data-lake and commitment-tier estimates.", contentTypes: ["Workbook"] },
       { version: "3.2.2", date: "20-04-2026", text: "Added Defender XDR Workbooks (*AnomaliesVisualization*, *AttackSurfaceReduction*, *AzureSentinelCost*, *AzureSentinelSecurityAlerts*, *IntsightsIOCWorkbook*, *MITREAttack*, and *SecurityOperationsEfficiency*) and repackaged Solution with V3.1.", contentTypes: ["Workbook"] },
+      { version: "3.0.8", date: "31-08-2026", text: "Reorganized *AzureSentinelCost* Workbook into collapsible sections and added Free Sentinel Data, Retention, Commitment Tier, and Data Lake cost estimates. Charts now scale their time grain to the selected range, license grants are prorated per interval, the commitment tier recommendation is withheld with a countdown until 31 days of data are available, and Logic App scoping was corrected to use explicit resource IDs.", contentTypes: ["Workbook"] },
       { version: "3.0.7", date: "21-07-2026", text: "Fixed bugs in *AnalyticsEfficiency* Workbook (typo fixes, added MITRE ATT&CK tactics, removed hardcoded timeContext overrides), rebranded 'Azure Sentinel' to 'Microsoft Sentinel' across *SentinelCentral*, *AzureSentinelSecurityAlerts*, and *AnalyticsEfficiency* Workbooks, fixed layout issues in *IntsightsIOCWorkbook*, and updated *MITREAttack* Workbook tactic mappings.", contentTypes: ["Workbook"] },
       { version: "3.0.6", date: "13-01-2026", text: "Updated *IncidentOverview* Workbook to correct the incident render issue by using ProviderIncidentId with IncidentNumber", contentTypes: ["Workbook"] },
       { version: "3.0.5", date: "24-09-2025", text: "Updated *SecurityOperationsEfficiency* to fix Mean time to triage", contentTypes: [] },
@@ -5320,6 +5324,7 @@ export const RAW_SOLUTIONS = [
     name: "Zoom Reports",
     alias: "ZoomReports",
     entries: [
+      { version: "3.2.2", date: "04-12-2026", text: "Added multi-account support in Zoom Reports CCF connector 3.2.2, with account and connection attribution in ZoomV2_CL for new connections. Existing connections continue to collect data without reconfiguration.", contentTypes: [] },
       { version: "3.0.11", date: "15-06-2026", text: "Deprecate Zoom Reports (using Azure Function)", contentTypes: [] },
       { version: "3.0.10", date: "29-04-2026", text: "Bump version to 3.0.10 for a new publishing, same connector content as the previous one", contentTypes: [] },
       { version: "3.0.9", date: "29-04-2026", text: "Update Cloud recording api polling interval to one day with one day delay to reduce duplication", contentTypes: [] },
