@@ -97,6 +97,12 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "Akamai DataStream CCF",
+    entries: [
+      { version: "3.0.0", date: "27-11-2026", text: "Initial release. Akamai DataStream 2 web logs CCF connector (StorageAccountBlobContainer) ingesting Akamai edge HTTP access logs from Azure Blob Storage into AkamaiDataStreamWebLog_CL.", contentTypes: [] },
+    ],
+  },
+  {
     name: "Akamai DDOS Protection",
     entries: [
       { version: "3.0.3", date: "28-09-2026", text: "Fixed Akamai CCF pagination by retaining time-window polling for initial requests and sending only offset parameters on subsequent pages, preventing skipped events without blocking connection initialization.", contentTypes: [] },
@@ -647,6 +653,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Box",
     entries: [
+      { version: "3.1.9", date: "07-12-2026", text: "Fixed CCF Data Connector Enterprise ID parameterization during OAuth2 authentication and aligned the DCR session_id type with the BoxEventsV2_CL destination table schema.", contentTypes: ["Data Connector"] },
       { version: "3.1.8", date: "02-12-2026", text: "Updated Analytic Rule Box - Abnormal user activity so it compares each user's last hour with their own hourly baseline over the previous 14 days.", contentTypes: ["Analytic Rule"] },
       { version: "3.1.7", date: "19-10-2026", text: "Updated rule to compare the new user's email domain with the corporate domain from SrcUserUpn, normalizing both to lowercase.", contentTypes: [] },
       { version: "3.1.6", date: "11-08-2026", text: "Added top-level action_by ingestion and exposed recorded_at through the parser.", contentTypes: ["Parser"] },
@@ -1458,6 +1465,12 @@ export const RAW_SOLUTIONS = [
     entries: [
       { version: "3.0.0", date: "11-03-2026", text: "Updated connector files to use template variables; updated documentation link; version bump to 3.0.0", contentTypes: [] },
       { version: "3.0.0", date: "11-03-2026", text: "Fix naming inconsistencies in DataBahn solution files.", contentTypes: [] },
+    ],
+  },
+  {
+    name: "Databricks",
+    entries: [
+      { version: "3.0.0", date: "09-12-2026", text: "Initial Solution Release. New CCF Data Connector 'DatabricksAuditLogs_CCF' for Databricks on AWS audit logs delivered to Amazon S3; 4 Analytic Rules; 3 Hunting Queries.", contentTypes: ["Analytic Rule","Hunting Query","Data Connector"] },
     ],
   },
   {
@@ -2576,6 +2589,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Lookout",
     entries: [
+      { version: "3.0.7", date: "02-12-2026", text: "Mapped analytic rules, hunting query and workbooks to the CCF connector (LookoutStreaming_Definition) and fixed connector metadata. Rewrote the V2 analytic rules against the MRA v2 API and added a connector health rule, corrected parser, DCR and workbook field paths, added LookoutMtdV2_CL column descriptions, and consolidated packaging; reconnect the connector after updating to apply the new DCR.", contentTypes: ["Analytic Rule","Hunting Query","Workbook","Parser"] },
       { version: "3.0.6", date: "25-06-2026", text: "Cursor timeout fix: Changed CCF pagingType from PersistentToken to NextPageToken. The persistent oid cursor expired server-side after ~24 hours causing the connector to silently stop ingesting. NextPageToken scopes the last_oid cursor to within-cycle pagination only; between cycles the CCF uses start_time time-window advancement, eliminating cross-cycle cursor staleness. DCR field path fixes: corrected threat.id → threat.guid, threat.action → threat.details.response, device.email_address → device.info.email, smishing_alert.id → smishing_alert.guid in DCR transformKql, LookoutEvents parser, and LookoutEvents.json workbook. Removed logResponseContent: true from PollingConfig.", contentTypes: ["Workbook","Parser"] },
       { version: "3.0.5", date: "01-06-2026", text: "Streaming CCF data-loss fix: Lookout Mobile Risk API v2 returns the unique event identifier in the top-level oid field, not id. The DCR streamDeclarations did not declare oid, so the identifier was silently dropped on ingest, leaving LookoutMtdV2_CL.id empty for every record and breaking EventId-based correlation in analytic rules, hunting queries, and workbooks. Added oid to the DCR streamDeclarations and to the LookoutMtdV2_CL custom table schema, updated the DCR transformKql to populate id = coalesce(tostring(id), tostring(oid)), and updated the LookoutEvents parser EventId projection to the same coalesce so existing detections continue to work unchanged. Branding fix: Workbooks/WorkbooksMetadata.json — Azure Sentinel Solution → Microsoft Sentinel Solution for LookoutEventsV2. Analytic rules / workbooks: updated to use LookoutAPI connector with LookoutEvents data type. Streaming connector upgraded to RestApiPoller. Threat detection rule (LookoutThreatEventV2) now filters to ThreatStatus in (\"OPEN\", \"ACTIVE\") and ThreatAction == \"DETECTED\" to suppress alerts on already-remediated incidents. Packaging: regenerated with the supported V3 tool; package version aligned across all components.", contentTypes: ["Analytic Rule","Hunting Query","Workbook","Parser"] },
       { version: "3.0.4", date: "24-04-2026", text: "Fixed APIKey bracket escaping in mainTemplate.json: changed [[parameters('applicationKey')]] to [[parameters('applicationKey')] to prevent ARM expression evaluation error (expected token 'EndOfData' and actual 'RightSquareBracket') when Sentinel instantiates the ResourcesDataConnector template.", contentTypes: [] },
@@ -4344,14 +4358,6 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
-    name: "Sonrai Security",
-    alias: "SonraiSecurity",
-    entries: [
-      { version: "3.0.1", date: "27-05-2023", text: "Sonrai CCF private preview", contentTypes: [] },
-      { version: "3.0.0", date: "04-12-2023", text: "Added entity mapping to Analytic Rules", contentTypes: ["Analytic Rule"] },
-    ],
-  },
-  {
     name: "Sophos Endpoint Protection",
     entries: [
       { version: "3.2.2", date: "20-04-2026", text: "Repackaged the Solution to V3.1 version 3.2.2 and updated Data Connector documentation links.", contentTypes: ["Data Connector"] },
@@ -4413,6 +4419,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Squadra Technologies SecRmm",
     entries: [
+      { version: "3.2.2", date: "09-12-2026", text: "Replaced the Data Connector with a Codeless Connector Framework (CCF) Push connector that uses the Logs Ingestion API (supports Microsoft Sentinel data lake). The previous Azure Function / HTTP Data Collector API connector is no longer part of the solution. Updated the Workbook: tabs for charts, all events, writes, online/offline, devices, authorization failures, administration changes, encryption, models and users; time range, computer and user filters; fixed the Microsoft Defender query.", contentTypes: ["Data Connector","Workbook"] },
       { version: "3.0.0", date: "15-11-2025", text: "Added Analytical Rule", contentTypes: ["Analytic Rule"] },
     ],
   },
