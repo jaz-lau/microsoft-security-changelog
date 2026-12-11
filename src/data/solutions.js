@@ -24,6 +24,7 @@ export const RAW_SOLUTIONS = [
     name: "Abnormal Security",
     alias: "AbnormalSecurity",
     entries: [
+      { version: "3.1.1", date: "02-12-2026", text: "Show the Region picker during solution installation and list only Log Analytics workspaces in the selected region.", contentTypes: [] },
       { version: "3.1.0", date: "05-06-2026", text: "Added Microsoft Sentinel content for the CCF Push connector to meet MISA integration criteria: four scheduled Analytic Rules (high-risk email attack, account takeover, user-reported malicious email, vendor compromise) with entity mappings and MITRE ATT&CK techniques; four Hunting Queries; four Parsers normalizing the per-event-type tables to friendly column names; an Abnormal Security Overview Workbook; and an incident-comment Playbook.", contentTypes: ["Analytic Rule","Hunting Query","Playbook","Workbook","Parser"] },
       { version: "3.0.0", date: "08-05-2026", text: "Added CCF Push connector with multi-table routing (9 tables), DeployPushConnectorButton, and OAuth 2.0 authentication. Legacy Azure Functions connector retained for backward compatibility.", contentTypes: [] },
       { version: "3.0.0", date: "08-05-2026", text: "Full MLA column parity: renamed abx_body_* columns to abx_body_abx_body_*, added abx_body_abx_metadata_* columns across all 9 streams. Fixed DCR transforms with explicit tostring(abx_body) and tostring(abx_metadata) conversions. Fixed fallback stream to Custom-ABNORMAL_SECURITY_LOGS_CL. Added top-level workspace/tables resources in mainTemplate for direct ARM deployment.", contentTypes: [] },
@@ -331,6 +332,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Auth0",
     entries: [
+      { version: "3.2.3", date: "08-12-2026", text: "Fixed duplicate ingestion on initial connection and reconnection, and improved rate-limit handling", contentTypes: [] },
       { version: "3.2.2", date: "20-04-2026", text: "Repackaged the Solution to V3.1 version 3.2.2 and updated Data Connector documentation link.", contentTypes: ["Data Connector"] },
       { version: "3.2.1", date: "23-09-2026", text: "Added OrganizationId, OrganizationName, and SecurityContext fields to the Auth0 Logs (via Codeless Connector Framework) Data Connector.", contentTypes: ["Data Connector"] },
       { version: "3.2.0", date: "20-07-2026", text: "Auth0 Logs (via Codeless Connector Framework) Data Connector now supports collecting from multiple Auth0 hosts (multi-domain) and tags each record with the Auth0Domain column", contentTypes: ["Data Connector"] },
@@ -1322,6 +1324,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Cyborg Security HUNTER",
     entries: [
+      { version: "3.0.1", date: "02-12-2026", text: "Corrected invalid tactic name CommandandControl to CommandAndControl in two Hunting Queries; updated the dead sign-up and Environment links in the Data Connector and removed its broken screenshot", contentTypes: ["Hunting Query","Data Connector"] },
       { version: "3.0.0", date: "22-11-2023", text: "Initial Submission", contentTypes: [] },
     ],
   },
@@ -1674,6 +1677,12 @@ export const RAW_SOLUTIONS = [
       { version: "3.0.1", date: "16-07-2026", text: "Promoted ElasticAgent CCF data connector from public preview to GA", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "11-05-2026", text: "Data Connector via Codeless Connector Framework added", contentTypes: ["Data Connector"] },
       { version: "2.0.0", date: "14-06-2022", text: "Data Connector customs added", contentTypes: ["Data Connector"] },
+    ],
+  },
+  {
+    name: "Elliot by Vision",
+    entries: [
+      { version: "3.2.2", date: "07-12-2026", text: "Initial Microsoft Sentinel Content Hub release: Vision Feeds codeless data connector (one API key and a list of feed IDs; each feed is read when connected and then once a day into ThreatIntelIndicators; the Threat Intelligence - TAXII connector is also supported), 3 analytic rules (ASIM Network Session, ASIM DNS, Microsoft Entra ID sign-ins), 3 hunting queries, the Elliot-Triage playbook (Elliot verdict, labels and an assessment comment on each incident, with its two automation rules), the Vision Feeds and Vision Infrastructure Context watchlists, and an overview workbook.", contentTypes: ["Analytic Rule","Hunting Query","Data Connector","Playbook","Workbook"] },
     ],
   },
   {
@@ -2293,6 +2302,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Hybrid Attack - Cloud & Identity",
     entries: [
+      { version: "3.0.1", date: "11-12-2026", text: "Replaced invalid tactic ValidAccounts with InitialAccess in four Hunting Queries and added Execution to the WMI query", contentTypes: ["Hunting Query"] },
       { version: "3.0.0", date: "26-06-2026", text: "Private Preview Release", contentTypes: [] },
     ],
   },
@@ -2319,8 +2329,9 @@ export const RAW_SOLUTIONS = [
   {
     name: "Illumio Insight",
     entries: [
-      { version: "3.3.3", date: "17-05-2026", text: "Description , Polling api and Table columns changes for CCF Data Connector", contentTypes: ["Data Connector"] },
-      { version: "3.3.2", date: "29-09-2025", text: "Dsecription , Instruction changes for CCF Data Connector , changing ps script to change desriptions in UiDefnition", contentTypes: ["Data Connector"] },
+      { version: "3.3.4", date: "25-11-2026", text: "Change of data type for CCF Data Connector.", contentTypes: ["Data Connector"] },
+      { version: "3.3.3", date: "17-05-2026", text: "Description , Polling api and Table columns changes for CCF Data Connector.", contentTypes: ["Data Connector"] },
+      { version: "3.3.2", date: "29-09-2025", text: "Dsecription , Instruction changes for CCF Data Connector , changing ps script to change desriptions in UiDefnition.", contentTypes: ["Data Connector"] },
       { version: "3.3.1", date: "12-09-2025", text: "Adding iIlumio InsightsSummary CCF Data Connector to Illumio Insights Solution, changing URL of Illumio Resources to gw.console.illum.io", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "10-08-2025", text: "Corrected the links in the solution.", contentTypes: [] },
     ],
@@ -3109,6 +3120,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Mulesoft",
     entries: [
+      { version: "3.2.3", date: "11-12-2026", text: "Promoted the MuleSoft CloudHub Application Logs Push CCF Data Connector to General Availability (GA). Added descriptions for log and alert table timestamps; polling configurations are unchanged.", contentTypes: ["Data Connector"] },
       { version: "3.2.2", date: "23-11-2026", text: "Added CloudHub 1.0/2.0 selection with shared Connected App OAuth2 credentials and one MulesoftCloudhubAlerts_CL destination, distinguished by CloudHubVersion; preserved parser access to historical 2.0 data, removed Basic for new CCF connections and corrected ARM workspace resolution. Simplified the CCF configuration UI, documented snapshots and migration, and changed Alerts polling to every 24 hours with a 48-hour connectivity window to reduce repeated collection without claiming ingestion deduplication.", contentTypes: ["Parser"] },
       { version: "3.2.1", date: "17-08-2026", text: "Promoted MuleSoft CloudHub Alerts CCF connector from Public Preview to GA.", contentTypes: [] },
       { version: "3.2.0", date: "02-07-2026", text: "Fixed Data Connectors Count issue on UI.", contentTypes: ["Data Connector"] },
@@ -3750,6 +3762,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Qualys VM Knowledgebase",
     entries: [
+      { version: "3.2.0", date: "08-12-2026", text: "Added multi-instance support to the CCF Data Connector with a connections grid, unique connection aliases, independent credentials and filters, legacy connection upgrade guidance, and a sample Knowledge Base query. Quoted the workspace placeholder in connection resource names for portal substitution.", contentTypes: ["Data Connector"] },
       { version: "3.1.4", date: "11-09-2026", text: "Updated the CCF Data Connector to use the QualysKnowledgeBase schema, explicit table queries, configurable discovery and patchability filters, current Qualys API documentation links, and simplified migration guidance; restored a meaningful All discovery-method key while omitting that optional API filter. Enhanced the QualysKB Parser to normalize all 22 fields and deduplicate record versions by QID and last modification time.", contentTypes: ["Data Connector","Parser"] },
       { version: "3.1.3", date: "17-07-2026", text: "CCF connector - fix incomplete data ingestion.", contentTypes: [] },
       { version: "3.1.2", date: "29-04-2026", text: "Moving Connector to GA.", contentTypes: [] },
