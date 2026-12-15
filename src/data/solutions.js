@@ -725,6 +725,12 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "Check Point AI Agent Security",
+    entries: [
+      { version: "3.2.2", date: "06-12-2026", text: "Initial release of the Check Point AI Agent Security data connector. Sends the risks Check Point identifies on AI agents to the Microsoft-managed PartnerRiskEvents shared table through the Azure Monitor Logs Ingestion API; no custom table is created. The data collection rule renames ResourceId, ResourceType and ResourceName to TargetResourceId, TargetResourceType and TargetResourceName.", contentTypes: ["Data Connector"] },
+    ],
+  },
+  {
     name: "Check Point CloudGuard CNAPP",
     entries: [
       { version: "3.0.0", date: "18-11-2024", text: "Initial Solution release", contentTypes: [] },
@@ -1162,13 +1168,6 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
-    name: "Cortex XDR",
-    entries: [
-      { version: "3.0.1", date: "29-11-2024", text: "Added new data connector.", contentTypes: ["Data Connector"] },
-      { version: "3.0.0", date: "28-07-2023", text: "Initial Solution Release", contentTypes: [] },
-    ],
-  },
-  {
     name: "Cribl",
     entries: [
       { version: "3.0.1", date: "08-08-2025", text: "Corrected Query in Parsers to display correct columns.", contentTypes: ["Parser"] },
@@ -1390,6 +1389,13 @@ export const RAW_SOLUTIONS = [
     name: "Cyjax",
     entries: [
       { version: "3.0.0", date: "02-03-2026", text: "Initial Solution for Cyjax Data Connector, playbooks and Workbook", contentTypes: ["Data Connector","Playbook","Workbook"] },
+    ],
+  },
+  {
+    name: "Cylus",
+    entries: [
+      { version: "3.1.0", date: "29-11-2026", text: "Migrated the CylusOne CEF data connector to AMA, added the CylusOne (via Codeless Connector Framework) data connector, and updated the CylusOneAlerts parser (fixed column names, added AffectedAssets).", contentTypes: ["Data Connector","Parser"] },
+      { version: "3.0.0", date: "06-11-2023", text: "Initial Solution Release", contentTypes: [] },
     ],
   },
   {
@@ -2626,6 +2632,12 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "Lumu Defender",
+    entries: [
+      { version: "3.0.0", date: "07-12-2026", text: "Initial solution release", contentTypes: [] },
+    ],
+  },
+  {
     name: "MailGuard 365",
     entries: [
       { version: "3.0.1", date: "14-09-2026", text: "Migrated data connector from the deprecated HTTP Data Collector API to the Azure Monitor Logs Ingestion API (Codeless Connector Framework Push pattern). Data now lands in the MG365ThreatData_CL table via a Data Collection Rule; the legacy MailGuard365_Threats_CL table is no longer written to. Updated workbook and hunting queries to the new schema.", contentTypes: ["Hunting Query","Data Connector","Workbook"] },
@@ -2821,6 +2833,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Microsoft Defender XDR",
     entries: [
+      { version: "3.2.4", date: "11-12-2026", text: "Added new Hunting Query DetectRemoteCodeExecutionViaWmiTasksAndServices.yaml and optimized KQL query performance in Analytic Rule RareProcessAsService.yaml.", contentTypes: ["Analytic Rule","Hunting Query"] },
       { version: "3.2.3", date: "09-12-2026", text: "Replaced retired URLhaus IOC feed URLs in Hunting Queries, fixed registry key path in Analytic Rule and Hunting Query MosaicLoader.yaml, aligned instanceId with contentId in XDR Workbooks, and fixed typos in Analytic Rule and Hunting Queries names and descriptions.", contentTypes: ["Analytic Rule","Hunting Query","Workbook"] },
       { version: "3.2.2", date: "15-10-2026", text: "Fixed queries, time filters and charts in XDR Workbooks.", contentTypes: ["Workbook"] },
       { version: "3.2.1", date: "15-10-2026", text: "Added 3 XDR Workbooks alongside the existing Sentinel workbooks.", contentTypes: ["Workbook"] },
@@ -4358,6 +4371,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "SonicWall Cloud Secure Edge",
     entries: [
+      { version: "3.1.0", date: "01-12-2026", text: "Connector reads events from the new CSE API response format (data.events); reconnect the connector after upgrading. Records with no event ID are no longer stored. Connector no longer in preview. Workbook 1.3.0, a new hunting query, and two updated analytic rules.", contentTypes: ["Analytic Rule","Hunting Query","Workbook"] },
       { version: "3.0.0", date: "17-11-2026", text: "Initial solution release: CCF connector, CSEEvents parser, workbook, 7 analytic rules, and 6 hunting queries.", contentTypes: ["Analytic Rule","Hunting Query","Workbook","Parser"] },
     ],
   },
@@ -4558,6 +4572,12 @@ export const RAW_SOLUTIONS = [
     name: "Tailscale (CCF)",
     entries: [
       { version: "3.0.0", date: "19-05-2026", text: "Initial Solution Release", contentTypes: [] },
+    ],
+  },
+  {
+    name: "TAJ APPS Android C2 Feed",
+    entries: [
+      { version: "3.3.0", date: "10-12-2026", text: "Initial release: data connector (Codeless Connector Framework), 10 analytics rules, 14 hunting queries, a workbook, 4 parsers and an incident enrichment playbook.", contentTypes: ["Hunting Query","Data Connector","Playbook","Workbook","Parser"] },
     ],
   },
   {
@@ -4777,6 +4797,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Trend Micro Vision One",
     entries: [
+      { version: "3.2.3", date: "10-12-2026", text: "Added Defender XDR Custom Detection (uses static title, description, and High severity; alertDetailsOverride is not supported on Defender XDR) and XDR Workbook for hybrid V3.1 solution packaging; aligned Data Connector Content Hub display name with official product name (TrendAI Vision One™)", contentTypes: ["Data Connector","Workbook"] },
       { version: "3.0.1", date: "30-01-2025", text: "Updated hyperlink in Data Connector", contentTypes: ["Data Connector"] },
     ],
   },
