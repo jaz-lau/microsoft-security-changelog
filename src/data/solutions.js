@@ -605,6 +605,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Bitwarden",
     entries: [
+      { version: "3.0.1", date: "11-12-2026", text: "Deployment UI now shows the region picker, which fixes the \"location\" validation error on install. Added descriptions to the custom tables and columns. Updated the parser API version and the data connector parameter types.", contentTypes: ["Data Connector","Parser"] },
       { version: "3.0.0", date: "07-06-2024", text: "Initial Solution Release", contentTypes: [] },
     ],
   },
@@ -1635,6 +1636,13 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "DugganUSA Threat Intelligence",
+    entries: [
+      { version: "3.2.2", date: "13-12-2026", text: "Added the solution-level customer usage attribution tracking ID from Partner Center, updated the workbook to version 1.1.1, and regenerated the package with the V3.1 packaging tool, which requires solution version 3.2.2 or later.", contentTypes: ["Workbook"] },
+      { version: "3.1.1", date: "09-12-2026", text: "Initial DugganUSA Threat Intelligence solution release, published by DugganUSA LLC as a Partner-supported solution: a connector page for the built-in Threat Intelligence - TAXII connector (one-step deployment with your API key), five analytic rules (IP indicator in ASIM network sessions, domain indicator in ASIM DNS activity, a working Entra ID sign-in from an IP indicator, a daily digest of failed sign-ins from IP indicators, key-shaped secrets written to logs), eight hunting queries (ASIM, Microsoft Defender XDR, a 30-day retro-hunt and a 30-day secret sweep) and a workbook (indicators by type and confidence, a 30-day lookback against your own logs, and DugganUSA Edge Shield blocks when that table exists).", contentTypes: ["Analytic Rule","Hunting Query","Workbook"] },
+    ],
+  },
+  {
     name: "Dynamics 365",
     entries: [
       { version: "3.0.0 (Dynamics 365 CE Apps Solution)", date: "02-09-2024", text: "Fixed duplicate analytics rule query and Fixed Data Connector Title", contentTypes: ["Data Connector"] },
@@ -1728,6 +1736,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "ESET Protect Platform",
     entries: [
+      { version: "3.3.2", date: "10-12-2026", text: "Promoted the ESET Connect CCF Data Connector to General Availability (GA). Clarified the CloudOfficeTenantUuid custom-table description, documented legacy Function App table schemas, and fixed its table names to IntegrationTable_CL and IntegrationTableIncidents_CL; CCF polling configuration is unchanged.", contentTypes: ["Data Connector"] },
       { version: "3.3.1", date: "20-11-2026", text: "Corrected RestApiPoller delta-token property names and placement for incremental detection and incident ingestion. Transferred solution publisher and support ownership to Microsoft; the CCF connector is in public preview.", contentTypes: [] },
       { version: "3.3.0", date: "02-07-2026", text: "Created a new CCF Connector for all the products of ESET Protect Platform and updated the Parser to normalize data from both the legacy Azure Functions connector (IntegrationTable_CL) and the new CCF connector (IntegrationTableV2_CL)", contentTypes: ["Parser"] },
       { version: "3.1.1", date: "25-04-2025", text: "Add the location parameter to ARM template and update the email address.", contentTypes: [] },
@@ -2452,6 +2461,8 @@ export const RAW_SOLUTIONS = [
   {
     name: "Intel471",
     entries: [
+      { version: "3.2.2", date: "30-11-2026", text: "Added Playbook 'Intel 471 Credential Intelligence to Sentinel' (v1.0): ingests compromised credentials from Verity 471 into the Intel471Credentials_CL table. Grant the logic app the Monitoring Metrics Publisher role on the data collection rule; plaintext passwords are stored only if StorePlaintextPasswords is enabled.", contentTypes: ["Playbook"] },
+      { version: "3.2.2", date: "30-11-2026", text: "Updated Playbook 'Intel 471 Malware Intelligence to Sentinel' to v3.2: on Verity, bulletproof hosting indicators are now ingested alongside malware, YARA indicators are labelled yara, and cursor handling is more robust.", contentTypes: ["Playbook"] },
       { version: "3.0.2", date: "23-10-2026", text: "Corrected the marketplace Offer ID in the solution package so the Microsoft Sentinel content hub recognises updates to the published Intel 471 offer. Updated Playbook 'Intel 471 Malware Intelligence to Sentinel' to v3.1: it now reports solution version 3.0.2 in the User-Agent header sent to the Intel 471 API. No functional change to hunting queries or playbook logic.", contentTypes: ["Hunting Query","Playbook"] },
       { version: "3.0.1", date: "28-08-2026", text: "Added 25 Hunting Queries.", contentTypes: ["Hunting Query"] },
       { version: "3.0.1", date: "28-08-2026", text: "Updated Playbook 'Intel 471 Malware Intelligence to Sentinel' to v3.0: Key Vault secret names can now be supplied at deployment, and Blob storage now authenticates with the logic app's managed identity - grant it the Storage Blob Data Contributor role or every run fails.", contentTypes: ["Playbook"] },
@@ -2762,6 +2773,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Microsoft Business Applications",
     entries: [
+      { version: "3.2.7", date: "15-12-2026", text: "Enhanced the Dataverse Audit Logging Disabled analytics rule to support opt-in detection of explicit Log Access disable events, while preserving existing detection behavior and configurations.", contentTypes: [] },
       { version: "3.2.6", date: "26-11-2026", text: "Improved Dataverse audit-disable detection to cover organization-level audit disable events", contentTypes: [] },
       { version: "3.2.5", date: "26-10-2026", text: "Restored Power Automate, Dataverse, and Power Platform Admin CCF Data Connectors and repackaged the solution.", contentTypes: ["Data Connector"] },
       { version: "3.2.4", date: "25-10-2026", text: "Migrated Analytic Rules to Defender XDR Custom Detection format and added XDR Workbooks.", contentTypes: ["Analytic Rule","Workbook"] },
@@ -3430,6 +3442,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Oracle Cloud Infrastructure",
     entries: [
+      { version: "3.2.3", date: "15-12-2026", text: "Fixed Data Connector (CCF) DCR mappings (SrcIpAddr, oci-original-url) and stopped ingesting Authorization, opc-obo-token, Cookie, and identity credential values. Updated Parser (OCILogs) and added OracleCloudInfraConnector (OCI_LogsV2_CL) alongside OracleCloudInfrastructureLogsConnector (OCI_Logs_CL) across Analytic Rules, Hunting Queries, XDR Detections, and Workbooks.", contentTypes: ["Analytic Rule","Hunting Query","Data Connector","Workbook","Parser"] },
       { version: "3.2.2", date: "22-10-2026", text: "Added Defender XDR custom detections and Defender XDR workbook support.", contentTypes: ["Workbook"] },
       { version: "3.0.11", date: "21-08-2026", text: "Prevent identity credential ingestion.", contentTypes: [] },
       { version: "3.0.10", date: "26-05-2026", text: "Updated OCI connector UI to include IAM permissions guidance and removed the \"Important -\" label.", contentTypes: [] },
