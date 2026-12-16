@@ -655,6 +655,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Box",
     entries: [
+      { version: "3.2.0", date: "10-12-2026", text: "Added multi-enterprise support to the Box CCF Data Connector with independent connections and Enterprise ID attribution for new connections; existing connections continue collecting unchanged. The connection pane submits client credentials directly and uses the Add connection button label.", contentTypes: ["Data Connector"] },
       { version: "3.1.9", date: "07-12-2026", text: "Fixed CCF Data Connector Enterprise ID parameterization during OAuth2 authentication and aligned the DCR session_id type with the BoxEventsV2_CL destination table schema.", contentTypes: ["Data Connector"] },
       { version: "3.1.8", date: "02-12-2026", text: "Updated Analytic Rule Box - Abnormal user activity so it compares each user's last hour with their own hourly baseline over the previous 14 days.", contentTypes: ["Analytic Rule"] },
       { version: "3.1.7", date: "19-10-2026", text: "Updated rule to compare the new user's email domain with the corporate domain from SrcUserUpn, normalizing both to lowercase.", contentTypes: [] },
@@ -1576,6 +1577,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "DomainTools",
     entries: [
+      { version: "3.2.2", date: "04-12-2026", text: "EnrichDomain saves to DomainToolsDomainEnrichment_CL with the Logs Ingestion API and the Function App's managed identity (the HTTP Data Collector API is retired); the ASIM DNS playbook no longer needs the workspace key. EnrichDomain fixes: IP addresses and bare suffixes are no longer sent to Iris Enrich, 100 domains per request, network errors and missing fields handled, duplicate SSL fields removed, a failed save returns an error.", contentTypes: ["Playbook"] },
       { version: "3.0.0", date: "29-01-2024", text: "App insights to LA change in data connector and repackage", contentTypes: ["Data Connector"] },
     ],
   },
@@ -2010,6 +2012,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Apigee",
     entries: [
+      { version: "3.1.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.1.1", date: "20-08-2025", text: "Moving Google Apigee CCF Data Connector to GA", contentTypes: ["Data Connector"] },
       { version: "3.1.0", date: "20-05-2025", text: "Migrated the Function app connector to CCF Data Connector and Updated the Parser", contentTypes: ["Data Connector","Parser"] },
       { version: "3.1.0", date: "28-02-2025", text: "Added new CCP Data Connector to the Solution", contentTypes: ["Data Connector"] },
@@ -2031,6 +2034,7 @@ export const RAW_SOLUTIONS = [
     name: "Google Cloud Platform CDN",
     alias: "GoogleCloudPlatformCDN",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "13-08-2025", text: "Google Cloud Platform CDN CCF Connector moving to GA.", contentTypes: [] },
       { version: "3.0.0", date: "20-03-2025", text: "Initial Solution Release.", contentTypes: [] },
     ],
@@ -2047,6 +2051,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform Cloud Run",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "02-09-2025", text: "GCP Cloud Run CCF Conector moving to GA", contentTypes: [] },
       { version: "3.0.0", date: "14-07-2025", text: "Initial Solution Release and Added new CCF Data Connector.", contentTypes: ["Data Connector"] },
     ],
@@ -2054,6 +2059,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform Compute Engine",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "28-08-2025", text: "Moving Google Cloud Platform Compute Engine CCF Data Connector to GA.", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "17-07-2025", text: "Initial Solution Release.", contentTypes: [] },
     ],
@@ -2074,6 +2080,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform Firewall Logs",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "28-05-2025", text: "Updated Data Connector to add support for multiple collectors", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "19-11-2024", text: "Initial Solution release", contentTypes: [] },
     ],
@@ -2097,6 +2104,7 @@ export const RAW_SOLUTIONS = [
     name: "Google Cloud Platform IDS",
     alias: "GoogleCloudPlatformIDS",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "13-08-2025", text: "Google Cloud Platform IDS CCF Data Connector moving to GA", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "11-03-2025", text: "Initial Solution Release", contentTypes: [] },
     ],
@@ -2104,6 +2112,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform Load Balancer Logs",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding for dedicated Pub/Sub resources and shared authentication, and documented the custom log table.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "28-03-2025", text: "Moving Solution from Public Preview to Globally available.", contentTypes: [] },
       { version: "3.0.0", date: "14-02-2025", text: "Initial Solution Release.", contentTypes: [] },
     ],
@@ -2112,6 +2121,7 @@ export const RAW_SOLUTIONS = [
     name: "Google Cloud Platform NAT",
     alias: "GoogleCloudPlatformNAT",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "03-09-2025", text: "Google Cloud Platform NAT CCF Data Connector moving to GA", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "17-07-2025", text: "Initial Solution Release.", contentTypes: [] },
       { version: "3.0.0", date: "17-07-2025", text: "Added new CCF Connector - *GCPNATLogsCCPDefinition.*", contentTypes: [] },
@@ -2121,6 +2131,7 @@ export const RAW_SOLUTIONS = [
     name: "Google Cloud Platform Resource Manager",
     alias: "GoogleCloudPlatformResourceManager",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "02-09-2025", text: "GCP Resource Manager CCF Conector moving to GA", contentTypes: [] },
       { version: "3.0.0", date: "18-06-2025", text: "Initial Solution Release.", contentTypes: [] },
     ],
@@ -2142,6 +2153,7 @@ export const RAW_SOLUTIONS = [
     name: "Google Cloud Platform SQL",
     alias: "GoogleCloudPlatformSQL",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "02-09-2025", text: "GCP Cloud SQL CCF Conector moving to GA", contentTypes: [] },
       { version: "3.0.0", date: "16-07-2025", text: "Initial Solution Release and Added new CCF Data Connector.", contentTypes: ["Data Connector"] },
     ],
@@ -2149,6 +2161,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Google Cloud Platform VPC Flow Logs",
     entries: [
+      { version: "3.0.2", date: "15-12-2026", text: "Updated Data Connector onboarding with shared authentication, dedicated Pub/Sub resources, Terraform and manual setup, and troubleshooting.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "26-06-2025", text: "GCP Pub/Sub VPC Flow Logs CCF Connector moving to GA.", contentTypes: [] },
       { version: "3.0.0", date: "26-02-2025", text: "Initial Solution Release.", contentTypes: [] },
       { version: "3.0.0", date: "26-02-2025", text: "New CCP Data Connector 'GCP Pub/Sub VPC Flow Logs'.", contentTypes: ["Data Connector"] },
@@ -2773,6 +2786,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Microsoft Defender for Cloud",
     entries: [
+      { version: "3.2.2", date: "09-12-2026", text: "Added 3 Defender Native Workbooks (ArcMulticloudInventory.json, DefenderCSPM.json, Log4jVulnerability.json) under XDR Workbooks/ and updated the solution package to 3.2.2.", contentTypes: ["Workbook"] },
       { version: "3.2.1", date: "15-10-2026", text: "Added 1 disabled Defender XDR Custom Detection (CoreBackupDeletionwithSecurityAlert.yaml) alongside the existing Sentinel Analytic Rule and updated the solution package to 3.2.1.", contentTypes: ["Analytic Rule"] },
       { version: "3.0.3", date: "06-12-2025", text: "Moved MicrosoftDefenderForCloudTenantBased's Data Connector from public preview to Global Availability", contentTypes: ["Data Connector"] },
       { version: "3.0.2", date: "15-04-2024", text: "Updated Data Connector MicrosoftDefenderForCloudTenantBased's kind as GenericUI", contentTypes: ["Data Connector"] },
@@ -3535,6 +3549,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Palo Alto Prisma Cloud CWPP",
     entries: [
+      { version: "3.1.0", date: "14-12-2026", text: "Enabled multiple Data Connector connections with per-console PrismaCloudDomain enrichment and migration guidance while preserving the existing connector title; clarified table column descriptions.", contentTypes: ["Data Connector"] },
       { version: "3.0.4", date: "12-10-2026", text: "Repackaged the solution to address the API version issue for DCR and changed the data connector parameters to have securestring.", contentTypes: ["Data Connector"] },
       { version: "3.0.3", date: "03-01-2024", text: "Repackaged for _solutionVersion issue in resource", contentTypes: [] },
       { version: "3.0.2", date: "03-01-2024", text: "Updated package version and password as a securestring", contentTypes: [] },
@@ -3566,6 +3581,12 @@ export const RAW_SOLUTIONS = [
     entries: [
       { version: "3.2.2", date: "04-11-2026", text: "Added Defender XDR XDR Workbook and updated Workbook query", contentTypes: ["Workbook"] },
       { version: "3.0.0", date: "16-10-2024", text: "Updated solution to fix content issue and data type for Workbook issue", contentTypes: ["Workbook"] },
+    ],
+  },
+  {
+    name: "Perimeter 81",
+    entries: [
+      { version: "3.0.0", date: "15-12-2026", text: "Converted the legacy Data Connector to a Codeless Connector Framework (CCF) Push connector and added the Perimeter81ActivityLogs parser to normalize legacy and new tables, with updated solution-packaged Workbook v1.0.3 and sample queries; users of the earlier PR parser alias must replace Perimeter81ActivityLogsV2 with Perimeter81ActivityLogs in their queries. Regenerated the V3 package with an explicitly scoped DCE resource ID and a cloud-independent uninstall URL; corrected the Check Point Portal event-forwarding documentation link.", contentTypes: ["Data Connector","Workbook","Parser"] },
     ],
   },
   {
