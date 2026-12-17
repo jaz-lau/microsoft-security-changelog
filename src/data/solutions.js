@@ -561,6 +561,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Barracuda WAF",
     entries: [
+      { version: "3.1.0", date: "11-12-2026", text: "Added the REST API v3.2 CCF Data Connector and five Parsers, with migration guidance for the deprecated legacy agent connector. Updated solution publishing metadata to Microsoft.", contentTypes: ["Data Connector","Parser"] },
       { version: "3.0.0", date: "09-07-2024", text: "Deprecating data connectors.", contentTypes: ["Data Connector"] },
     ],
   },
