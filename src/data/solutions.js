@@ -196,6 +196,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "ANYRUN",
     entries: [
+      { version: "3.0.2", date: "10-12-2026", text: "Added TI Lookup Playbooks (ANYRUN-TI-Lookup-URL, ANYRUN-TI-Lookup-IP, and ANYRUN-TI-Lookup-Hash). Added explicit error handling for Key Vault secret retrieval and ANY.RUN API failures", contentTypes: ["Playbook"] },
       { version: "3.0.1", date: "02-11-2026", text: "Fixed the location issue in Sentinel-FA/azuredeploy.json and updated logos and images in the respective playbook README.md files.", contentTypes: ["Playbook"] },
       { version: "3.0.0", date: "19-10-2026", text: "Initial Solution Release.", contentTypes: [] },
     ],
@@ -1007,6 +1008,12 @@ export const RAW_SOLUTIONS = [
     name: "Claroty xDome",
     entries: [
       { version: "3.0.0", date: "16-04-2024", text: "Initial Solution Release", contentTypes: [] },
+    ],
+  },
+  {
+    name: "Claroty xDome CCF",
+    entries: [
+      { version: "3.0.0", date: "17-12-2026", text: "Initial submission of the Claroty xDome CCF solution, including connector definition, DCR and polling configuration, seven destination tables, parsers, workbook, analytic rules, hunting queries, sample data, and package artifacts for deployment.", contentTypes: ["Analytic Rule","Hunting Query","Workbook","Parser"] },
     ],
   },
   {
@@ -3205,6 +3212,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "NCSC-NL NDN Cyber Threat Intelligence Sharing",
     entries: [
+      { version: "3.0.2", date: "16-12-2026", text: "Fix release, ARM template validation error ($connection) and TLP typo.", contentTypes: [] },
       { version: "3.0.1", date: "06-10-2025", text: "Fix release, such as Azure portal bug, broken link and typo corrections.", contentTypes: [] },
       { version: "3.0.0", date: "19-05-2025", text: "Initial release of the NCSC-NL NDNShareSTIXObjects Playbook.", contentTypes: ["Playbook"] },
     ],
@@ -3783,6 +3791,7 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQCVPN Overlay",
     alias: "QCryptonPQCVPNOverlay",
     entries: [
+      { version: "3.0.1", date: "11-12-2026", text: "PQC module update. Migrated ML-KEM-768 from Cloudflare CIRCL to Go standard library crypto/mlkem (implements FIPS 203) and ML-DSA-65 from CIRCL to Go standard library crypto/mldsa (implements FIPS 204). CMVP validation of these PQC algorithms under the Go Cryptographic Module is pending. Symmetric primitives continue to use the OpenSSL FIPS Provider (CMVP #5586). Removed Cloudflare CIRCL dependency entirely. Go version bumped from 1.22 to 1.27.", contentTypes: [] },
       { version: "3.0.0", date: "01-11-2026", text: "Initial release of the QCrypton PQC VPN Overlay solution. Includes 1 Data Connector (Codeless Connector Framework — RestApiPoller), 6 Analytic Rules, 1 Workbook, and 1 Playbook.", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
   },
@@ -3810,7 +3819,8 @@ export const RAW_SOLUTIONS = [
   {
     name: "Qualys VM Knowledgebase",
     entries: [
-      { version: "3.2.0", date: "08-12-2026", text: "Added multi-instance support to the CCF Data Connector with a connections grid, unique connection aliases, independent credentials and filters, legacy connection upgrade guidance, and a sample Knowledge Base query. Quoted the workspace placeholder in connection resource names for portal substitution.", contentTypes: ["Data Connector"] },
+      { version: "3.2.1", date: "17-12-2026", text: "Corrected the Azure Function Data Connector Azure Government deployment badge URL and repackaged the solution for Marketplace resubmission.", contentTypes: ["Data Connector"] },
+      { version: "3.2.0", date: "17-12-2026", text: "Added multi-instance support to the CCF Data Connector with a connections grid, unique connection aliases, independent credentials and filters, legacy connection upgrade guidance, and a sample Knowledge Base query. Quoted the workspace placeholder in connection resource names for portal substitution.", contentTypes: ["Data Connector"] },
       { version: "3.1.4", date: "11-09-2026", text: "Updated the CCF Data Connector to use the QualysKnowledgeBase schema, explicit table queries, configurable discovery and patchability filters, current Qualys API documentation links, and simplified migration guidance; restored a meaningful All discovery-method key while omitting that optional API filter. Enhanced the QualysKB Parser to normalize all 22 fields and deduplicate record versions by QID and last modification time.", contentTypes: ["Data Connector","Parser"] },
       { version: "3.1.3", date: "17-07-2026", text: "CCF connector - fix incomplete data ingestion.", contentTypes: [] },
       { version: "3.1.2", date: "29-04-2026", text: "Moving Connector to GA.", contentTypes: [] },
