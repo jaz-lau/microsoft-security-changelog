@@ -205,6 +205,7 @@ export const RAW_SOLUTIONS = [
     name: "Apache HTTP Server",
     alias: "ApacheHTTPServer",
     entries: [
+      { version: "3.2.3", date: "18-12-2026", text: "Replace revoked ATT&CK technique IDs in ApacheHTTPServer hunting queries.", contentTypes: ["Hunting Query"] },
       { version: "3.2.2", date: "03-11-2026", text: "Added Defender XDR Custom Detections and XDR Workbook for Apache HTTP Server migration, and repackaged the V3.1 solution.", contentTypes: ["Workbook"] },
       { version: "3.0.3", date: "23-09-2026", text: "Updated the Workbook JSON and refreshed its description.", contentTypes: ["Workbook"] },
       { version: "3.0.2", date: "23-07-2026", text: "Fixed Parser (ApacheHTTPServer) to correctly parse negative timezone offsets and honor the offset when setting EventStartTime", contentTypes: ["Parser"] },
