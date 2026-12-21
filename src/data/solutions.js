@@ -152,6 +152,13 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "Am I Being Pwned",
+    alias: "AmIBeingPwned",
+    entries: [
+      { version: "3.2.2", date: "15-12-2026", text: "Initial release: CCF data connector for Am I Being Pwned events (alerts, detections, closed threats, lead changes, agent removals), 3 analytic rules with Host and Account entities, 4 hunting queries, 1 workbook", contentTypes: ["Analytic Rule","Hunting Query","Data Connector","Workbook"] },
+    ],
+  },
+  {
     name: "Amazon Web Services",
     entries: [
       { version: "3.2.2", date: "25-10-2026", text: "Added Defender XDR Custom Detections and XDR Workbooks for Amazon Web Services migration, and repackaged the V3.1 solution.", contentTypes: ["Workbook"] },
@@ -1188,6 +1195,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "CrowdStrike Falcon Endpoint Protection",
     entries: [
+      { version: "3.5.0", date: "15-12-2026", text: "Added new CCF connector CrowdStrike Managed AWS-S3 Falcon Data Replicator and parser. Deprecated label for the previous CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3) connector.", contentTypes: ["Parser"] },
       { version: "3.4.4", date: "21-10-2026", text: "Added Microsoft Defender XDR custom detections and an XDR workbook migrated from the solution's Microsoft Sentinel analytic rules and workbook", contentTypes: ["Analytic Rule","Workbook"] },
       { version: "3.4.3", date: "06-10-2026", text: "Updated the CrowdStrike API connector DCR naming and configuration, and added upgrade guidance for V2 tables.", contentTypes: [] },
       { version: "3.4.2", date: "25-09-2026", text: "Added the CrowdStrike API parser to the solution package", contentTypes: ["Parser"] },
@@ -1475,6 +1483,10 @@ export const RAW_SOLUTIONS = [
   {
     name: "Darktrace",
     entries: [
+      { version: "3.4.0", date: "14-12-2026", text: "Renamed existing Darktrace ActiveAI Security Platform Connector to Darktrace Threat Visualizer Connector and updated the workbook to match.", contentTypes: ["Workbook"] },
+      { version: "3.3.0", date: "02-12-2026", text: "Added new custom tables for Darktrace Platform Portal Detections, Audit Events and System Health Alerts.", contentTypes: [] },
+      { version: "3.2.2", date: "25-11-2026", text: "Repackaged the Darktrace solution with V3.1 packaging at the minimum qualification-supported release version. Preserved SecureAI PartnerRiskEvents routing and ResourceId, ResourceType, and ResourceName to TargetResource field mappings, along with existing connectors, analytic rules, and workbooks.", contentTypes: ["Analytic Rule","Workbook"] },
+      { version: "3.2.0", date: "12-11-2026", text: "Added the Darktrace Platform Portal Data Connector to push events to the Microsoft-managed PartnerRiskEvents shared table without custom table deployment. The DCR preserves the input contract and renames ResourceId, ResourceType, and ResourceName to TargetResourceId, TargetResourceType, and TargetResourceName; shared-table queries filter Darktrace events.", contentTypes: ["Data Connector"] },
       { version: "3.1.1", date: "30-06-2026", text: "Fixed link to Darktrace set up guide", contentTypes: [] },
       { version: "3.1.0", date: "17-06-2026", text: "Added modelBreaches and accountName to DarktraceIncidents_CL, accountName to DarktraceModelAlerts_CL. Updated analytic rules with Account entity mapping for SaaS/identity correlation.", contentTypes: ["Analytic Rule"] },
       { version: "3.0.0", date: "06-03-2026", text: "Added new Darktrace ActiveAI Security Platform CCF data connector, DCR, custom tables, workbook, and two new analytic rules; relabeled legacy REST API connector, workbook, and analytic rules as (Legacy)", contentTypes: ["Analytic Rule","Data Connector","Workbook"] },
@@ -1927,6 +1939,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Fortinet FortiNDR Cloud",
     entries: [
+      { version: "3.2.2", date: "18-11-2026", text: "Added Defender XDR Detection migrated from Analytic Rule, added XDR Workbook migrated from Workbook, and updated Data Connector Application Insights resource with WorkspaceResourceId", contentTypes: ["Analytic Rule","Data Connector","Workbook"] },
       { version: "3.1.1", date: "24-08-2026", text: "Adding Analytic Rule to comply with MISA requirements", contentTypes: ["Analytic Rule"] },
       { version: "3.1.0", date: "26-05-2026", text: "Updated to use LogIngestion instead of the deprecated HTTP Data Collector API", contentTypes: [] },
       { version: "3.0.3", date: "05-05-2025", text: "Use Flex Consumption plan to hold Data Connector", contentTypes: ["Data Connector"] },
@@ -2415,6 +2428,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Infoblox",
     entries: [
+      { version: "3.1.3", date: "17-12-2026", text: "Secured the Dossier lookup endpoint with Microsoft Entra authentication, added input validation and KQL string escaping, fixed the playbook table schema names by changing them from dynamic to static, and added descriptions to the custom table schemas for all tables.", contentTypes: ["Playbook"] },
       { version: "3.1.2", date: "01-09-2026", text: "Migrated Dossier data ingestion in InfobloxCloudDataConnector to the Log Ingestion API (DCE/DCR) and updated the Data Connector UI page.", contentTypes: ["Data Connector"] },
       { version: "3.1.1", date: "26-08-2026", text: "Protected Infoblox API keys using secure workflow parameters and secured HTTP action inputs and outputs.", contentTypes: [] },
       { version: "3.1.0", date: "17-07-2026", text: "Updated playbooks, parsers, workbooks and analytic rule from SOC insight v1 to Infoblox for IQ for Threat Defense (SOC insight v2).", contentTypes: ["Analytic Rule","Playbook","Workbook","Parser"] },
@@ -2634,6 +2648,13 @@ export const RAW_SOLUTIONS = [
       { version: "3.0.2", date: "12-12-2023", text: "Removed deprecated Analytical Rules", contentTypes: ["Analytic Rule"] },
       { version: "3.0.1", date: "07-11-2023", text: "Changes for rebranding from Azure Active Directory to Microsoft Entra ID & Microsoft 365 Defender to Microsoft Defender XDR", contentTypes: [] },
       { version: "3.0.0", date: "19-05-2023", text: "Deprecating outdated IOC Based Analytic Rules", contentTypes: ["Analytic Rule"] },
+    ],
+  },
+  {
+    name: "Locate Risk",
+    alias: "LocateRisk",
+    entries: [
+      { version: "3.2.2", date: "18-12-2026", text: "Initial release: CCF Push connector for LocateRisk EASM findings (LocateRiskFindings_CL), parser LocateRiskFindings, workbook LocateRisk External Attack Surface, three analytics rules and two hunting queries.", contentTypes: ["Hunting Query","Workbook","Parser"] },
     ],
   },
   {
@@ -2868,6 +2889,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Microsoft Defender XDR",
     entries: [
+      { version: "3.2.5", date: "15-12-2026", text: "Corrected invalid tactic values in three Hunting Queries: Initial access to InitialAccess (Email bombing), Persistence written as a list item (Scheduled Task Creation), and removed the non-tactic Vulnerability (SAM Name Change CVE-2021-42278).", contentTypes: ["Hunting Query"] },
       { version: "3.2.4", date: "11-12-2026", text: "Added new Hunting Query DetectRemoteCodeExecutionViaWmiTasksAndServices.yaml and optimized KQL query performance in Analytic Rule RareProcessAsService.yaml.", contentTypes: ["Analytic Rule","Hunting Query"] },
       { version: "3.2.3", date: "09-12-2026", text: "Replaced retired URLhaus IOC feed URLs in Hunting Queries, fixed registry key path in Analytic Rule and Hunting Query MosaicLoader.yaml, aligned instanceId with contentId in XDR Workbooks, and fixed typos in Analytic Rule and Hunting Queries names and descriptions.", contentTypes: ["Analytic Rule","Hunting Query","Workbook"] },
       { version: "3.2.2", date: "15-10-2026", text: "Fixed queries, time filters and charts in XDR Workbooks.", contentTypes: ["Workbook"] },
@@ -3430,6 +3452,12 @@ export const RAW_SOLUTIONS = [
     name: "OneTrust",
     entries: [
       { version: "3.0.0", date: "24-10-2025", text: "Initial release of the OneTrust CCF connector.", contentTypes: [] },
+    ],
+  },
+  {
+    name: "Onplana",
+    entries: [
+      { version: "3.0.0", date: "19-12-2026", text: "Initial solution release: the Onplana Audit Log data connector (Codeless Connector Framework, RestApiPoller) and the OnplanaAudit_CL table.", contentTypes: ["Data Connector"] },
     ],
   },
   {
@@ -4410,6 +4438,7 @@ export const RAW_SOLUTIONS = [
     name: "SOC Radar",
     alias: "SOCRadar",
     entries: [
+      { version: "3.0.2", date: "18-12-2026", text: "Fixed Content Hub install of SOCRadar-Alarm-Import and SOCRadar-Alarm-Sync playbooks (removed utcNow()-based triggerStartTime parameters that caused InvalidTemplate); playbooks updated to 1.0.1 (template version tags, release notes, metadata, custom table descriptions); regenerated package with the V3 tool (incident API URLs resolve correctly, solution dependencies listed).", contentTypes: ["Playbook"] },
       { version: "3.0.1", date: "17-06-2026", text: "Version bump to align the published package with the catalog; no template or playbook logic changes.", contentTypes: ["Playbook"] },
       { version: "3.0.0", date: "26-02-2026", text: "Initial release.", contentTypes: [] },
     ],
@@ -4803,6 +4832,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Trend Micro Apex One",
     entries: [
+      { version: "3.2.4", date: "19-12-2026", text: "Corrected invalid tactic names in two Hunting Queries.", contentTypes: ["Hunting Query"] },
       { version: "3.2.3", date: "16-11-2026", text: "Updated Parser TMApexOneEvent to fix project-away column resolution error.", contentTypes: ["Parser"] },
       { version: "3.2.2", date: "28-10-2026", text: "Added Defender XDR analytics detections and workbooks for Trend Micro Apex One.", contentTypes: ["Workbook"] },
       { version: "3.0.3", date: "13-12-2024", text: "Removed Deprecated Data Connectors", contentTypes: ["Data Connector"] },
