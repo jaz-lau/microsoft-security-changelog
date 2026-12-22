@@ -2292,6 +2292,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Halcyon",
     entries: [
+      { version: "3.2.1", date: "16-12-2026", text: "Fixes connector deployment failing when the legacy HalcyonEvents_CL table was previously deleted. No action is required for existing 3.2.0 installations; the HalcyonEvents_CL table is no longer used and may be safely deleted.", contentTypes: [] },
       { version: "3.2.0", date: "10-06-2026", text: "New connector, new event and alert tables with OCSF schema, and parsers", contentTypes: ["Parser"] },
       { version: "3.1.0", date: "24-03-2026", text: "Update Connector to receive events with OCSF schemas", contentTypes: [] },
       { version: "3.0.0", date: "09-12-2025", text: "Initial Solution release", contentTypes: [] },
@@ -3813,7 +3814,8 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQC Scanner Agent",
     alias: "QCryptonPQCScannerAgent",
     entries: [
-      { version: "3.0.0", date: "04-11-2026", text: "Initial release of the QCrypton PQC Scanner Agent solution. Includes: 1 Data Connector (Codeless Connector Framework — RestApiPoller, polling QCrypton API for internal network scan findings); 6 scheduled Analytic Rules (network appliance quantum-vulnerable certificate, internal endpoint weak TLS, new quantum-vulnerable appliance detection, PQC-ready appliance confirmation, high-risk internal endpoint, appliance certificate expiring with classical algorithm); 1 Workbook (Internal Network PQ Readiness dashboard with vendor breakdown, trend analysis, and certificate expiry tracking); 1 Playbook (Teams notification on Sentinel incidents).", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
+      { version: "3.0.1", date: "14-12-2026", text: "Version bump and repackaging. Updated solution manifest component paths to match repository folder names. Bumped data connector, analytic rule, and solution component versions to 3.0.1. Corrected analytic rules count from 6 to 15 in solution description.", contentTypes: ["Analytic Rule","Data Connector"] },
+      { version: "3.0.0", date: "04-11-2026", text: "Initial release of the QCrypton PQC Scanner Agent solution. Includes: 1 Data Connector (Codeless Connector Framework — RestApiPoller, polling QCrypton API for internal network scan findings); 15 scheduled Analytic Rules (6 core rules for network appliance quantum-vulnerable certificate, internal endpoint weak TLS, new quantum-vulnerable appliance detection, PQC-ready appliance confirmation, high-risk internal endpoint, appliance certificate expiring with classical algorithm; plus 9 vendor-specific rules for Palo Alto, Cisco, and Fortinet appliance firmware, inspection coverage, and VPN/IPSec configuration); 1 Workbook (Internal Network PQ Readiness dashboard with vendor breakdown, trend analysis, and certificate expiry tracking); 1 Playbook (Teams notification on Sentinel incidents).", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
   },
   {
@@ -5237,6 +5239,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "WhoisXML API",
     entries: [
+      { version: "3.0.1", date: "21-12-2026", text: "Updated the Data Connector page and the solution description to say that the analytic rules install as templates and do not run until you create them. The page now gives the steps.", contentTypes: ["Analytic Rule","Data Connector"] },
       { version: "3.0.0", date: "25-11-2026", text: "Initial release: CCF data connector for Newly Registered Domains 2.0, Threat Intelligence and Bulk Registration Risk; 6 analytic rules matching them against DNS, web proxy, endpoint and email logs; 3 hunting queries; 3 watchlists.", contentTypes: ["Analytic Rule","Hunting Query","Data Connector"] },
     ],
   },
