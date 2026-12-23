@@ -1317,7 +1317,7 @@ export const RAW_SOLUTIONS = [
     name: "Cybersixgill Actionable Alerts",
     alias: "Cybersixgill-Actionable-Alerts",
     entries: [
-      { version: "3.1.0", date: "19-06-2026", text: "Added Codeless Connector Framework (CCF) data connector and a unified CyberSixgill_Alerts parser that combines the legacy Azure Function table (CyberSixgill_Alerts_CL) and the CCF table (CyberSixgillAlertsV2_CL); updated Hunting Query and Workbooks to use the parser", contentTypes: ["Hunting Query","Data Connector","Workbook","Parser"] },
+      { version: "3.1.0", date: "21-12-2026", text: "Added Codeless Connector Framework (CCF) data connector and a unified CyberSixgill_Alerts parser that combines the legacy Azure Function table (CyberSixgill_Alerts_CL) and the CCF table (CyberSixgillAlertsV2_CL); updated Hunting Query and Workbooks to use the parser. Added the required TimeGenerated column description.", contentTypes: ["Hunting Query","Data Connector","Workbook","Parser"] },
       { version: "3.0.1", date: "02-09-2024", text: "Updated the python runtime version to 3.11", contentTypes: [] },
       { version: "3.0.0", date: "20-02-2024", text: "Replaced Hyperlinks with Shortlinks (aka.ms) in Data Connector", contentTypes: ["Data Connector"] },
     ],
@@ -3204,6 +3204,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Multi Cloud Attack Coverage Essentials - Resource Abuse",
     entries: [
+      { version: "3.2.4", date: "23-12-2026", text: "Fix alert title column in Cross-Cloud Suspicious user activity observed in GCP rule.", contentTypes: [] },
       { version: "3.2.3", date: "28-10-2026", text: "Added Defender XDR Custom Detections for V3.1 dual-surface package", contentTypes: [] },
       { version: "3.0.3", date: "07-06-2024", text: "Analytical Rule description updated", contentTypes: ["Analytic Rule"] },
       { version: "3.0.2", date: "08-04-2024", text: "Added Account and FullName in entity mapping", contentTypes: [] },
@@ -4385,6 +4386,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Snowflake",
     entries: [
+      { version: "3.2.5", date: "04-12-2026", text: "Added PAT (default), interactive Snowflake OAuth, and Microsoft Entra External OAuth authentication choices to the CCF Data Connector, with unattended provisioning and credential-rotation guidance.", contentTypes: ["Data Connector"] },
       { version: "3.2.4", date: "29-11-2026", text: "Corrected the CCF Data Connector OAuth redirect URI to the documented portal.azure.com host", contentTypes: ["Data Connector"] },
       { version: "3.2.3", date: "20-11-2026", text: "Migrated to Snowflake OAuth", contentTypes: [] },
       { version: "3.2.2", date: "21-10-2026", text: "Migrated Analytic Rules to Microsoft Defender XDR Custom Detections (XDR Detections) and the Workbook to an XDR Workbook; fixed EventType field in 2 login-failure Analytic Rules (LoginEventType).", contentTypes: ["Analytic Rule","Workbook"] },
@@ -4497,6 +4499,12 @@ export const RAW_SOLUTIONS = [
     name: "Speculus Threat Intelligence",
     entries: [
       { version: "3.0.0", date: "28-07-2026", text: "Initial release: CCF TAXII 2.1 poller data connector, Speculus_Indicators_CL custom table + DCR, 3 analytics rules, and pb-speculus-incident-enrichment playbook (on-demand IP entity lookup against the Speculus REST API, posted as an incident comment)", contentTypes: ["Data Connector","Playbook"] },
+    ],
+  },
+  {
+    name: "Spikerz",
+    entries: [
+      { version: "3.0.0", date: "14-12-2026", text: "Initial release. Adds the Spikerz CCF Push Data Connector, which ingests Spikerz alerts into Spikerz_Alerts_CL, security activity logs into Spikerz_ActivityLogs_CL and workspace audit logs into Spikerz_AuditLogs_CL through the Azure Monitor Logs Ingestion API, together with 13 Analytic Rules, 5 Hunting Queries and a Workbook.", contentTypes: ["Analytic Rule","Hunting Query","Data Connector","Workbook"] },
     ],
   },
   {
