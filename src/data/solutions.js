@@ -1299,6 +1299,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Cybereinforce",
     entries: [
+      { version: "3.2.0", date: "22-12-2026", text: "Added AI Security (AgenticSecurity) analytics rules so SOC teams get Microsoft Sentinel incidents from Cybereinforce AI Security: External AI attack, Internal AI misuse (both with per-detection severity and MITRE ATT&CK mapping via alert details override), Device isolated, Device isolation failed, and Automatic response paused. Same data connector and CybereinforceCTE_CL table - no new ingestion path. Connector description and sample queries updated to cover AI Security.", contentTypes: ["Data Connector"] },
       { version: "3.1.0", date: "26-11-2026", text: "Added the Cybereinforce data connector (Codeless Connector Framework, RestApiPoller): Microsoft Sentinel collects events from all Cybereinforce products (Browser, Email Security, Host Enforcement, Brand Protection, platform audit) every 5 minutes with only a Cybereinforce MicrosoftToken. New Product column on CybereinforceCTE_CL. Replaces the scheduled Logic App connector (Logic Apps already deployed keep working).", contentTypes: ["Data Connector"] },
       { version: "3.0.0", date: "14-08-2026", text: "Corrected solution package structure (content package registration), registered custom table schema for KQL validation, added MITRE ATT&CK tactics and techniques to the 11 attack-detection rules (the remaining 7 rules are operational/capacity alerts - license expiry, device/rule quota, enrollment on-hold - with no corresponding adversary technique, so left unmapped by design), added workbook preview images and logo.", contentTypes: ["Workbook"] },
     ],
@@ -2604,6 +2605,7 @@ export const RAW_SOLUTIONS = [
     name: "KELA Brand Control",
     alias: "KELABrandControl",
     entries: [
+      { version: "3.0.1", date: "17-12-2026", text: "Updated publisherId and offerId to match Partner Center.", contentTypes: [] },
       { version: "3.0.0", date: "07-10-2026", text: "Initial Solution Release.", contentTypes: [] },
     ],
   },
@@ -3586,6 +3588,12 @@ export const RAW_SOLUTIONS = [
     ],
   },
   {
+    name: "Palo Alto PAN-OS - Community Edition",
+    entries: [
+      { version: "3.0.0", date: "23-12-2026", text: "Initial solution release: PaloAltoPANOS Parser for native PAN-OS syslog, with Analytic Rules, Hunting Queries and Workbooks adapted from the PaloAlto-PAN-OS (CEF) solution", contentTypes: ["Analytic Rule","Hunting Query","Workbook","Parser"] },
+    ],
+  },
+  {
     name: "Palo Alto Prisma Cloud",
     alias: "PaloAltoPrismaCloud",
     entries: [
@@ -4524,6 +4532,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "SpyCloud Enterprise Protection CCF",
     entries: [
+      { version: "3.0.2", date: "17-12-2026", text: "Corrected solution identity (publisherId/offerId) to match the Partner Center offer. Fixes \"content template not found\" error when connecting the data connector.", contentTypes: ["Data Connector"] },
       { version: "3.0.1", date: "28-08-2026", text: "Reliability and deployment fixes across ingestion, analytics, and playbooks. Added severity-30 Identity Access Records analytic rule. Removed unnecessary Automation Rules and related configurations. Standardized solution naming and support details.", contentTypes: ["Analytic Rule","Playbook"] },
       { version: "3.0.0", date: "09-06-2026", text: "Initial CCF-based release. SpyCloud Watchlist and Breach Catalog CCF data connector (Compass daily feed included), two built-in analytic rules (AR_Breached_Users_20, AR_malware_25), two KQL parsers (get_Spycloud_enriched_data, get_spycloud_compass_data), MDE Automation playbook, and Conditional Access playbook.", contentTypes: ["Analytic Rule","Data Connector","Playbook","Parser"] },
     ],
