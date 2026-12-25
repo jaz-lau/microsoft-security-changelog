@@ -1673,6 +1673,7 @@ export const RAW_SOLUTIONS = [
   {
     name: "Dynatrace",
     entries: [
+      { version: "3.0.5", date: "14-12-2026", text: "Removed the deprecated V1 data connectors and the deprecated Add_DynatraceApplicationSecurityAttackSourceIpThreatIntelligence playbook. Removed V1 references from Parsers (v3.1.0), Analytic Rules and workbook metadata. Removed Preview status from the V3 data connectors.", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook","Parser"] },
       { version: "3.0.4", date: "30-06-2026", text: "Added V3 data connectors (DynatraceRuntimeVulnerabilitiesV3, DynatraceAttacksV3, DynatraceAuditLogsV3, DynatraceProblemsV3) using the Dynatrace Grail DQL Storage Query API with platform token authentication. Updated parsers (v3.0.0) to union V1, V2, and V3 sources. Added STIX 2.1 threat intelligence playbook (replaces deprecated tiIndicators playbook). Fixed TimeGenerated in DynatraceRuntimeVulnerabilitiesV3 DCR to use source event timestamp. Fixed AttackIdentifier casing in playbooks. Marked V1 connectors as deprecated.", contentTypes: ["Data Connector","Playbook","Parser"] },
       { version: "3.0.3", date: "28-04-2026", text: "Fixed timestamp type mismatch in Parsers (DynatraceAttacks, DynatraceAuditLogs, DynatraceProblems, DynatraceSecurityProblems): V1 Unix epoch millisecond fields now converted to datetime, resolving duplicate typed columns in query results. Marked Add_DynatraceApplicationSecurityAttackSourceIpThreatIntelligence playbook as deprecated due to the deprecation of the Microsoft Graph Security tiIndicators API and its connector in Logic Apps.", contentTypes: ["Playbook","Parser"] },
       { version: "3.0.2", date: "02-04-2026", text: "Added DCR based connectors.", contentTypes: [] },
@@ -3801,6 +3802,7 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQC Engine",
     alias: "QCryptonPQCEngine",
     entries: [
+      { version: "3.0.1", date: "22-12-2026", text: "Added Azure Government cloud endpoint guidance. Updated author support email. Set TemplateSpec to false for 3.x.x packaging.", contentTypes: [] },
       { version: "3.0.0", date: "22-11-2026", text: "Initial release of the QCrypton PQC Engine solution. Includes 1 Data Connector (Codeless Connector Framework — RestApiPoller), 6 Analytic Rules, 1 Workbook, and 1 Playbook; added CredentialAccess tactic to VulnerableAlgorithmDetected and PQCDowngradeOnEngine analytic rules for MITRE ATT&CK T1040 mapping validation", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
   },
@@ -3808,6 +3810,7 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQC Proxy",
     alias: "QCryptonPQCProxy",
     entries: [
+      { version: "3.2.3", date: "22-12-2026", text: "Added Azure Government cloud endpoint guidance.", contentTypes: [] },
       { version: "3.2.2", date: "16-11-2026", text: "Initial release with 1 Data Connector (CCF), 6 Analytic Rules, 1 Workbook, and 1 Playbook; replaced T1499 with T1498 in TLSHandshakeFailureSpike and UpstreamConnectionFailures analytic rules; added WorkbooksMetadata entry with correct domain", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
   },
@@ -3815,6 +3818,7 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQC Scanner",
     alias: "QCryptonPQCScanner",
     entries: [
+      { version: "3.0.2", date: "22-12-2026", text: "Added Azure Government cloud endpoint guidance. Updated author support email. Set TemplateSpec to false for 3.x.x packaging.", contentTypes: [] },
       { version: "3.0.1", date: "13-11-2026", text: "Version bump and repackaging of the solution.", contentTypes: [] },
       { version: "3.0.0", date: "04-11-2026", text: "Initial release of the QCrypton PQC Scanner solution. Includes: 1 Data Connector (Codeless Connector Framework — RestApiPoller, PQReadiness_CL); 6 scheduled Analytic Rules (Key Vault vulnerable keys, Entra ID quantum-vulnerable certificates, App Gateway/Front Door classical TLS certs, App Service legacy TLS, long-lived certs signed classically, new vulnerable resource detection); 1 Workbook (PQ Readiness posture overview); 1 Playbook (Teams notification on incident).", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
@@ -3823,6 +3827,7 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQC Scanner Agent",
     alias: "QCryptonPQCScannerAgent",
     entries: [
+      { version: "3.0.2", date: "22-12-2026", text: "Added Azure Government cloud endpoint guidance. Synchronized solution version to 3.0.2. Updated author support email. Set TemplateSpec to false for 3.x.x packaging.", contentTypes: [] },
       { version: "3.0.1", date: "14-12-2026", text: "Version bump and repackaging. Updated solution manifest component paths to match repository folder names. Bumped data connector, analytic rule, and solution component versions to 3.0.1. Corrected analytic rules count from 6 to 15 in solution description.", contentTypes: ["Analytic Rule","Data Connector"] },
       { version: "3.0.0", date: "04-11-2026", text: "Initial release of the QCrypton PQC Scanner Agent solution. Includes: 1 Data Connector (Codeless Connector Framework — RestApiPoller, polling QCrypton API for internal network scan findings); 15 scheduled Analytic Rules (6 core rules for network appliance quantum-vulnerable certificate, internal endpoint weak TLS, new quantum-vulnerable appliance detection, PQC-ready appliance confirmation, high-risk internal endpoint, appliance certificate expiring with classical algorithm; plus 9 vendor-specific rules for Palo Alto, Cisco, and Fortinet appliance firmware, inspection coverage, and VPN/IPSec configuration); 1 Workbook (Internal Network PQ Readiness dashboard with vendor breakdown, trend analysis, and certificate expiry tracking); 1 Playbook (Teams notification on Sentinel incidents).", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
@@ -3831,6 +3836,7 @@ export const RAW_SOLUTIONS = [
     name: "Q Crypton PQCVPN Overlay",
     alias: "QCryptonPQCVPNOverlay",
     entries: [
+      { version: "3.0.2", date: "22-12-2026", text: "Added Azure Government cloud endpoint guidance.", contentTypes: [] },
       { version: "3.0.1", date: "11-12-2026", text: "PQC module update. Migrated ML-KEM-768 from Cloudflare CIRCL to Go standard library crypto/mlkem (implements FIPS 203) and ML-DSA-65 from CIRCL to Go standard library crypto/mldsa (implements FIPS 204). CMVP validation of these PQC algorithms under the Go Cryptographic Module is pending. Symmetric primitives continue to use the OpenSSL FIPS Provider (CMVP #5586). Removed Cloudflare CIRCL dependency entirely. Go version bumped from 1.22 to 1.27.", contentTypes: [] },
       { version: "3.0.0", date: "01-11-2026", text: "Initial release of the QCrypton PQC VPN Overlay solution. Includes 1 Data Connector (Codeless Connector Framework — RestApiPoller), 6 Analytic Rules, 1 Workbook, and 1 Playbook.", contentTypes: ["Analytic Rule","Data Connector","Playbook","Workbook"] },
     ],
